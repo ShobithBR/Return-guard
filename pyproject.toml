@@ -1,0 +1,13 @@
+[project]
+name = "returnguard"
+version = "0.1.0"
+description = "A defence-only return and RTO risk scorer for Indian D2C merchants, with honest held-out precision, recall and false-positive cost."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

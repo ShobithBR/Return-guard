@@ -1,0 +1,134 @@
+"""returnguard command line.
+
+  python -m returnguard demo                     generate a merchant, score it, benchmark 40 merchants, write report data
+  python -m returnguard generate --seed 7 --out data
+  python -m returnguard run data/input --out out      score any folder with orders.csv and outcomes.csv
+  python -m returnguard score data/input data/answer_key.json
+  python -m returnguard bench --merchants 20
+  python -m returnguard serve                    the examiner web app on http://127.0.0.1:8000
+  python -m returnguard samples                  write sample sets to upload in the web app
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from pathlib import Path
+
+from . import records
+from .generate import generate
+from .pipeline import run
+from .policy import ACTIONS
+
+
+def write_queue(res, folder: Path) -> Path:
+    folder.mkdir(parents=True, exist_ok=True)
+    path = folder / "decisions.csv"
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["order", "risk", "action", "what_to_do", "reason_1", "reason_2", "reason_3"])
+        for r in sorted(res.queue, key=lambda r: -r["p"]):
+            why = [x["text"] for x in r["reasons"]] + ["", "", ""]
+            w.writerow([r["id"], f"{r['p']:.3f}", r["action"], ACTIONS[r["action"]].label, *why[:3]])
+    return path
+
+
+def main() -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(prog="returnguard", description="Return and RTO risk scorer for Indian D2C merchants")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    g = sub.add_parser("generate")
+    g.add_argument("--seed", type=int, default=20261215)
+    g.add_argument("--per-day", type=int, default=160)
+    g.add_argument("--drift", action="store_true")
+    g.add_argument("--out", type=Path, default=Path("data"))
+    r = sub.add_parser("run")
+    r.add_argument("folder", type=Path)
+    r.add_argument("--out", type=Path, default=Path("out"))
+    r.add_argument("--blind", action="store_true", help="drop region features (tier and pincode)")
+    s = sub.add_parser("score")
+    s.add_argument("folder", type=Path)
+    s.add_argument("key", type=Path)
+    b = sub.add_parser("bench")
+    b.add_argument("--merchants", type=int, default=20)
+    b.add_argument("--out", type=Path, default=Path("out/benchmark.json"))
+    d = sub.add_parser("demo")
+    d.add_argument("--merchants", type=int, default=20)
+    w = sub.add_parser("serve")
+    w.add_argument("--port", type=int, default=8000)
+    w.add_argument("--no-browser", action="store_true")
+    sm = sub.add_parser("samples")
+    sm.add_argument("--out", type=Path, default=Path("samples"))
+    a = ap.parse_args()
+
+    if a.cmd == "serve":
+        from .server import serve
+        serve(a.port, not a.no_browser)
+        return 0
+    if a.cmd == "samples":
+        from .server import SAMPLES, write_samples
+        for folder in write_samples(a.out):
+            print(f"{folder}  and  {folder}.zip  ({SAMPLES[folder.name][3]})")
+        return 0
+    if a.cmd == "generate":
+        orders, outcomes, key = generate(a.seed, a.per_day, a.drift)
+        records.save(orders, outcomes, a.out / "input")
+        (a.out / "answer_key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
+        print(f"{len(orders)} orders, {len(outcomes)} known outcomes in {a.out / 'input'}; sealed key in {a.out / 'answer_key.json'}")
+        return 0
+    if a.cmd == "run":
+        orders, outcomes = records.load(a.folder)
+        res = run(orders, outcomes, blind=a.blind)
+        path = write_queue(res, a.out)
+        q = res.queue
+        flagged = sum(r["action"] != "ship" for r in q)
+        print(f"{len(q)} orders in the queue, {flagged} flagged; thresholds {res.t_confirm:.2f} / {res.t_strong:.2f}; {path}")
+        return 0
+    if a.cmd == "score":
+        from .score import evaluate
+        orders, outcomes = records.load(a.folder)
+        s = evaluate(run(orders, outcomes), json.loads(a.key.read_text(encoding="utf-8")))
+        p = s["policy"]
+        print(f"held-out test: {s['orders']} orders, AUC {s['auc']:.3f}, precision {p['precision']:.1%} "
+              f"(95% CI {s['ci']['precision'][0]:.1%}-{s['ci']['precision'][1]:.1%}), recall {p['recall']:.1%}, "
+              f"flagged {p['flag_rate']:.1%}, net saved {records.money(p['net'])}, false-positive cost {records.money(p['fp_cost'])}")
+        return 0
+    if a.cmd == "bench":
+        from .bench import bench
+        out = bench(a.merchants)
+        a.out.parent.mkdir(parents=True, exist_ok=True)
+        a.out.write_text(json.dumps(out, indent=1), encoding="utf-8")
+        for k in ("normal", "drift"):
+            n = out[k]
+            print(f"{k:6}: precision {n['precision']['mean']:.1%} recall {n['recall']['mean']:.1%} AUC {n['auc']['mean']:.3f} "
+                  f"beats best rule on {n['beats_best_rule']}/{n['merchants']}")
+        print(f"{out['seconds']:.0f} s, written to {a.out}")
+        return 0
+    if a.cmd == "demo":
+        from .bench import bench
+        from .score import evaluate
+        seed = 20261215
+        orders, outcomes, key = generate(seed)
+        records.save(orders, outcomes, Path("data/input"))
+        Path("data/answer_key.json").write_text(json.dumps(key, indent=1), encoding="utf-8")
+        res = run(orders, outcomes)
+        write_queue(res, Path("out"))
+        s = evaluate(res, key)
+        p = s["policy"]
+        print(f"merchant {seed}: {len(orders)} orders; held-out test {s['orders']} orders, {s['lost']} sent back")
+        print(f"  precision {p['precision']:.1%}  recall {p['recall']:.1%}  flagged {p['flag_rate']:.1%}  AUC {s['auc']:.3f}")
+        print(f"  net saved {records.money(p['net'])}  false-positive cost {records.money(p['fp_cost'])}")
+        out = bench(a.merchants)
+        Path("out/benchmark.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
+        for k in ("normal", "drift"):
+            n = out[k]
+            print(f"  {k:6} x{n['merchants']}: precision {n['precision']['mean']:.1%} recall {n['recall']['mean']:.1%} "
+                  f"beats best rule on {n['beats_best_rule']}/{n['merchants']}")
+        return 0
+    return 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

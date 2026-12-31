@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>returnguard</title>
+<meta name="claude:search" content="Examiner page for returnguard, a return and RTO risk scorer for Indian D2C merchants. A Python backend generates or loads a merchant's orders, trains on the past, tunes thresholds on a validation window and is judged on a sealed held-out fortnight: precision and recall with confidence intervals, a live precision-recall threshold, the rupee cost of false positives, simple-rule baselines, fairness by region, calibration, a review queue with reasons, abuse rings, and a benchmark over 40 merchants.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="offline glass deep" id="offline" role="alert" hidden>
+  <strong>The returnguard server isn't running</strong>
+  <p>The scoring runs in Python. In the project folder run <code>python -m returnguard serve</code>, then open the address it prints (usually <a href="http://127.0.0.1:8000/">http://127.0.0.1:8000</a>).</p>
+  <button class="ghost" id="retry" type="button">Try again</button>
+</div>
+
+<header class="hero" id="top">
+  <nav class="bar glass" aria-label="Sections">
+    <a class="brand" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.4 3.4 8.3 8 9 4.6-.7 8-4.6 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>returnguard</a>
+    <div class="links scroll"><a href="#tradeoff">Trade-off</a><a href="#money">Money</a><a href="#rules">Rules</a><a href="#fairness">Fairness</a><a href="#queue">Queue</a><a href="#rings">Rings</a><a href="#try">Try an order</a><a href="#bench">Robustness</a><a href="#method">Method</a></div>
+  </nav>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" id="eyebrow">Held-out test</p>
+      <h1 id="headline">Scoring the merchant…</h1>
+      <p class="lede" id="lede">Training on the past, tuning on validation, then judging a fortnight the model has never seen.</p>
+    </div>
+
+    <aside class="glass panel controls" aria-label="Choose a merchant">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tab-syn" aria-selected="true" aria-controls="pane-syn">Synthetic merchant</button>
+        <button role="tab" id="tab-up" aria-selected="false" aria-controls="pane-up">Your files</button>
+      </div>
+      <form id="pane-syn" role="tabpanel" aria-labelledby="tab-syn">
+        <label for="perday">Orders per day <output id="perday-out">160</output></label>
+        <input id="perday" type="range" min="40" max="400" step="10" value="160">
+        <div class="pair">
+          <label for="seed">Seed<input id="seed" type="number" inputmode="numeric" value="20261215"></label>
+          <fieldset><legend>Test fortnight</legend>
+            <div class="seg"><input type="radio" name="drift" id="d-steady" value="steady" checked><label for="d-steady">Steady</label><input type="radio" name="drift" id="d-drift" value="drift"><label for="d-drift">Drift</label></div>
+          </fieldset>
+        </div>
+        <div class="row"><button class="primary" id="run" type="submit">Run merchant</button><button class="ghost" id="shuffle" type="button">New seed</button></div>
+        <p class="hint">Drift adds a courier outage in tier-3 pincodes and abuse rings that only appear in the test fortnight.</p>
+      </form>
+      <form id="pane-up" role="tabpanel" aria-labelledby="tab-up" hidden>
+        <label class="drop" for="files" id="drop"><strong>Choose or drop a sample zip, or orders.csv and outcomes.csv</strong><span>answer_key.json optional: with it, the queue is scored</span>
+          <input id="files" type="file" accept=".csv,.zip,.json,text/csv,application/zip" multiple></label>
+        <ul class="chips" id="picked"></ul>
+        <div class="row"><button class="primary" id="upload" type="submit" disabled>Score my files</button></div>
+        <div class="samples"><p class="hint">Sample sets. Each zip holds orders.csv, outcomes.csv and the sealed answer key.</p><ul id="sample-list"></ul></div>
+      </form>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </aside>
+  </div>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section class="glass panel timeline-panel" aria-label="How the data is split">
+    <div class="field-head"><h2 class="h3">Split by time, never shuffled</h2><p class="legend"><i class="t fit"></i>Learns<i class="t val"></i>Tunes thresholds<i class="t test"></i>Sealed test</p></div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+</header>
+
+<main>
+  <section class="band" id="tradeoff">
+    <div class="head"><h2>The trade-off, on orders the model never saw</h2><p class="lede">Every point on the curve is a different threshold. Move it and watch what each extra catch costs in false alarms. The ring marks the threshold chosen on the validation window, before the test was opened. The curve starts above zero recall because orders from flagged abuse groups always get a step.</p></div>
+    <div class="glass panel tradeoff">
+      <div class="pr"><svg id="pr" viewBox="0 0 560 400" role="img" aria-label="Precision against recall on the held-out test"></svg></div>
+      <div class="readouts">
+        <label for="thr">Flag when risk is at least <output id="thr-out">0.30</output></label>
+        <input id="thr" type="range" min="0" max="1" step="0.005" value="0.3">
+        <div class="figgrid" id="live"></div>
+        <div class="confusion" id="confusion"></div>
+        <button class="ghost" id="reset-thr" type="button">Back to the validated threshold</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="money">
+    <div class="head"><h2 id="money-title">Where the money goes</h2><p class="lede">Expected rupees on the test fortnight, under the stated cost of each step. False positives are charged twice: the step itself, and the margin lost when a genuine customer walks away.</p></div>
+    <div class="money-grid">
+      <div class="glass panel"><h3 class="h3">Losses and what stopped them</h3><div class="bars" id="flow"></div></div>
+      <div class="glass panel"><h3 class="h3">What each kind of loss looks like</h3><div id="kinds"></div></div>
+      <div class="glass panel wide"><h3 class="h3">The assumptions behind every rupee</h3><div class="scroll"><table class="assume"><thead><tr><th>Step</th><th class="n">Cost per order</th><th class="n">Stops RTO</th><th class="n">Stops returns</th><th class="n">Genuine customers lost</th></tr></thead><tbody id="assume"></tbody></table></div><p class="hint" id="assume-note"></p></div>
+    </div>
+  </section>
+
+  <section class="band" id="rules">
+    <div class="head"><h2 id="rules-title">Against the rules a merchant would write</h2><p class="lede">The same test orders, the same costs. Each rule uses the strong step (prepay for COD, a manual check for prepaid) on the orders it picks.</p></div>
+    <div class="glass panel"><div class="rules-grid"><div><h3 class="h3">Net saved</h3><div class="bars" id="rule-net"></div></div><div><h3 class="h3">Precision and recall</h3><div id="rule-pr"></div></div></div></div>
+  </section>
+
+  <section class="band" id="fairness">
+    <div class="head"><h2>Fairness and calibration</h2><p class="lede">Pincode tier tracks income and region. A scorer that leans on it will ask tier-3 customers to prepay more often, including honest ones. These tables show how much, and what dropping region costs.</p></div>
+    <div class="fair-grid">
+      <div class="glass panel"><h3 class="h3">By pincode tier</h3><div class="scroll"><table><thead><tr><th>Tier</th><th class="n">Orders</th><th class="n">Sent back</th><th class="n">Flagged</th><th class="n">False-alarm rate</th><th class="n">Precision</th></tr></thead><tbody id="tiers"></tbody></table></div>
+        <div id="blind-box"><button class="ghost" id="blind" type="button">Compare a region-blind model</button><p class="hint">Retrains without tier and pincode features and scores the same test orders (about 5 seconds).</p></div></div>
+      <div class="glass panel"><h3 class="h3">Calibration</h3><svg id="calib" viewBox="0 0 360 300" role="img" aria-label="Predicted risk against actual send-back rate"></svg><p class="hint" id="brier"></p></div>
+      <div class="glass panel wide"><h3 class="h3">By payment method</h3><div class="scroll"><table><thead><tr><th>Payment</th><th class="n">Orders</th><th class="n">Sent back</th><th class="n">Flagged</th><th class="n">False-alarm rate</th><th class="n">Precision</th><th class="n">Recall</th></tr></thead><tbody id="pays"></tbody></table></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="queue">
+    <div class="head"><h2 id="q-title">Review queue</h2><p class="lede">What the merchant would act on today, riskiest first, each with the facts that pushed it up. On a scored run, each order also shows what really happened.</p></div>
+    <div class="filters" id="q-filters" role="group" aria-label="Filter by action"></div>
+    <div class="ex-grid">
+      <div class="glass list" id="q-list" role="listbox" aria-label="Flagged orders"></div>
+      <article class="glass deep detail" id="q-detail" aria-live="polite"></article>
+    </div>
+    <p class="hint dl"><a id="dl" href="/api/decisions.csv">Download every decision as CSV</a></p>
+  </section>
+
+  <section class="band" id="rings">
+    <div class="head"><h2 id="r-title">Abuse rings</h2><p class="lede">Accounts tied together by a shared device or address. Groups of four or more that are tightly tied and either already returning most orders or too new to have a history are flagged for review. Families and offices sharing a device rarely reach four.</p></div>
+    <div class="glass panel"><div class="m-stats" id="r-stats"></div><div class="scroll"><table><thead><tr><th>Group</th><th class="n">Accounts</th><th class="n">Orders</th><th>Why</th><th class="n">Sent back</th><th>Verdict</th></tr></thead><tbody id="r-rows"></tbody></table></div></div>
+  </section>
+
+  <section class="band" id="try">
+    <div class="head"><h2>Score an order yourself</h2><p class="lede">Describe an order and the backend scores it with the model just trained, against this merchant's real history.</p></div>
+    <div class="try-grid">
+      <form class="glass panel try-form" id="try-form">
+        <div class="pair"><fieldset><legend>Payment</legend><div class="seg"><input type="radio" name="pay" id="p-cod" value="cod" checked><label for="p-cod">COD</label><input type="radio" name="pay" id="p-upi" value="upi"><label for="p-upi">UPI</label><input type="radio" name="pay" id="p-card" value="card"><label for="p-card">Card</label></div></fieldset>
+          <fieldset><legend>Pincode tier</legend><div class="seg"><input type="radio" name="tier" id="t-m" value="metro" checked><label for="t-m">Metro</label><input type="radio" name="tier" id="t-2" value="tier2"><label for="t-2">Tier 2</label><input type="radio" name="tier" id="t-3" value="tier3"><label for="t-3">Tier 3</label></div></fieldset></div>
+        <div class="pair"><label for="f-cat">Category<select id="f-cat"><option value="apparel">Apparel</option><option value="footwear">Footwear</option><option value="beauty">Beauty</option><option value="electronics">Electronics</option><option value="home">Home</option></select></label>
+          <label for="f-val">Value (₹)<input id="f-val" type="number" min="50" max="500000" value="1800"></label></div>
+        <div class="pair"><label for="f-items">Items<input id="f-items" type="number" min="1" max="20" value="1"></label>
+          <label for="f-sizes">Sizes of the same item<input id="f-sizes" type="number" min="1" max="20" value="1"></label></div>
+        <div class="pair"><label for="f-disc">Discount %<input id="f-disc" type="number" min="0" max="90" value="0"></label>
+          <label for="f-hour">Hour placed (0-23)<input id="f-hour" type="number" min="0" max="23" value="14"></label></div>
+        <div class="pair"><label for="f-chan">Came from<select id="f-chan"><option value="app">App</option><option value="web">Website</option><option value="social">Social media link</option></select></label>
+          <label for="f-cust">Customer<select id="f-cust"><option value="new">New customer</option><option value="clean">Repeat, never returned</option><option value="returner">Repeat, returned twice or more</option></select></label></div>
+        <div class="checks"><label class="check"><input type="checkbox" id="f-otp" checked> Phone verified by OTP</label><label class="check"><input type="checkbox" id="f-land" checked> Address has a landmark</label>
+          <label class="check"><input type="checkbox" id="f-short"> Short address</label><label class="check"><input type="checkbox" id="f-ring"> Device already used by a flagged group</label></div>
+        <button class="primary" type="submit">Score this order</button>
+      </form>
+      <article class="glass deep panel try-out" id="try-out" aria-live="polite"><p class="empty">The result appears here.</p></article>
+    </div>
+  </section>
+
+  <section class="band" id="bench">
+    <div class="head"><h2 id="b-title">Robustness across merchants</h2><p class="lede" id="b-lede"></p></div>
+    <div class="glass panel bench">
+      <div class="bench-top"><div class="seg" role="group" aria-label="Behaviour" id="b-profile"></div><button class="ghost" id="b-run" type="button">Run 16 merchants</button></div>
+      <div class="b-cards" id="b-cards"></div>
+      <div class="b-strip"><h3 class="h3">Each merchant's precision and recall</h3><svg id="strip" viewBox="0 0 900 190" role="img" aria-label="Precision and recall per merchant"></svg></div>
+      <p class="hint" id="b-note"></p>
+    </div>
+  </section>
+
+  <section class="band" id="method">
+    <div class="head"><h2>Method, guarantees and limits</h2></div>
+    <div class="method-grid">
+      <div class="glass panel"><h3 class="h3">Why the test is honest</h3><ul class="ticks">
+        <li>Split by time: learn on the oldest orders, tune on the next block, test on the last fortnight. Nothing is shuffled.</li>
+        <li>Test outcomes are sealed in <code>answer_key.json</code>. Only the scorer reads it, and a test checks that no other module mentions it.</li>
+        <li>Features are point-in-time: an outcome counts only from the day the merchant would learn it. A test rewrites future outcomes and checks that past features don't move.</li>
+        <li>Thresholds are tuned on validation only. A test removes the queue entirely and checks the model and thresholds are unchanged.</li>
+        <li>Precision and recall carry 95% bootstrap intervals, and every headline is repeated on 40 merchants never used in development.</li></ul></div>
+      <div class="glass panel"><h3 class="h3">Defence only</h3><ul class="ticks">
+        <li>It scores the merchant's own orders and recommends a friendly step: confirm, ask for prepayment, or check by hand. It never cancels an order or blocks a person on its own.</li>
+        <li>No blocklists are shared and nothing leaves the machine. Devices and addresses are used only as opaque ids, to link one merchant's own accounts.</li>
+        <li>Every flag carries its reasons, so a support agent can explain it to the customer.</li>
+        <li>Nothing here generates fraud, probes another system or teaches evasion. The synthetic data exists only to measure the detector.</li></ul></div>
+      <div class="glass panel"><h3 class="h3">Limits</h3><ul class="ticks" id="limits">
+        <li>The data is synthetic. Real behaviour is messier, and the numbers here are a test of the method, not a promise.</li>
+        <li>Savings are expected values under the listed step costs and success rates. A merchant should measure those with an A/B test before trusting the rupee figures.</li>
+        <li>RTO is far more predictable at checkout than a later return. Most missed losses are returns.</li>
+        <li>Brand-new rings with no history are caught only through shared devices or addresses. A ring that uses fresh devices and addresses would slip through.</li></ul></div>
+    </div>
+  </section>
+</main>
+<footer class="band foot"><p>returnguard runs on this computer. Synthetic data unless you upload your own; uploads never leave the machine.</p></footer>
+<script src="app.js"></script>
+</body></html>
