@@ -6,14 +6,17 @@ now. For a synthetic merchant that queue is exactly the sealed test fortnight.
 """
 from __future__ import annotations
 
+import csv
+import io
+import math
 import time
 from collections import defaultdict
 from dataclasses import dataclass, field
 
 from . import rings
-from .features import build, reason
+from .features import History, build, reason
 from .model import Model
-from .policy import CONFIRM, SHIP, decide, gain, strong, tune
+from .policy import ACTIONS, CONFIRM, SHIP, decide, gain, strong, tune
 from .records import Order, Outcome
 
 RULES = {
@@ -36,21 +39,41 @@ class Result:
     rules: dict = field(default_factory=dict)
     seconds: float = 0.0
     cutoff: int = 0
+    as_of: int = 0
+    mature_by: int = 0
+    history: History | None = None
 
     @property
     def queue(self) -> list[dict]:
         return [r for r in self.rows if r["window"] == "queue"]
 
 
-def run(orders: list[Order], outcomes: list[Outcome], blind: bool = False) -> Result:
+def run(orders: list[Order], outcomes: list[Outcome], blind: bool = False, as_of: int | None = None) -> Result:
+    """Train, tune and decide as the merchant would on day `as_of`.
+
+    `as_of` is the go-live day: the export date, by default the day after the last outcome was learned. Orders
+    placed from then on, with no outcome, are the queue. Older orders with no outcome are still in flight. Of the
+    labelled orders, only mature ones (old enough that any outcome would be known by now) are learned from,
+    because among recent orders the RTOs come back first and would make the recent past look worse than it was.
+    """
     t0 = time.perf_counter()
     if not orders:
         raise ValueError("no orders")
     known = {r.order: r for r in outcomes}
-    feats, facts = build(orders, outcomes)
-    labelled = sorted(x["order"].day for x in facts if x["order"].id in known)
+    if as_of is None:
+        as_of = max((r.known_day for r in outcomes), default=max(o.day for o in orders)) + 1
+    late = [r for r in outcomes if r.known_day >= as_of]
+    if late:
+        raise ValueError(f"{len(late)} outcomes are dated on or after the go-live day; they were not known yet")
+    day_of = {o.id: o.day for o in orders}
+    delays = sorted(r.known_day - day_of[r.order] for r in outcomes if r.order in day_of)
+    mature_by = min(45, delays[int(len(delays) * .99)] if delays else 30)   # how long outcomes take to settle
+    history = History()
+    feats, facts = build(orders, outcomes, history)
+    labelled = sorted(x["order"].day for x in facts if x["order"].id in known and x["order"].day + mature_by < as_of)
     if len(labelled) < 300:
-        raise ValueError(f"only {len(labelled)} orders have a known outcome; at least 300 are needed to learn from")
+        raise ValueError(f"only {len(labelled)} orders have a settled outcome (older than {mature_by} days with a known "
+                         f"result); at least 300 are needed to learn from")
     cutoff = labelled[len(labelled) * 2 // 3]
     fit_f, fit_y = [], []
     for f, x in zip(feats, facts):
@@ -65,11 +88,14 @@ def run(orders: list[Order], outcomes: list[Outcome], blind: bool = False) -> Re
     rows = []
     for f, x in zip(feats, facts):
         o = x["order"]
-        w = "queue" if o.id not in known else "fit" if o.day < cutoff else "val"
+        if o.id in known:
+            w = "fit" if o.day < cutoff else "val" if o.day + mature_by < as_of else "settling"
+        else:
+            w = "queue" if o.day >= as_of else "in_flight"
         r = {"id": o.id, "day": o.day, "window": w, "p": model.prob(f), "payment": o.payment, "value": o.value,
              "tier": o.tier, "category": o.category, "customer": o.customer, "pincode": o.pincode,
              "first": x["first"], "cust_lost": x["cust_lost"], "order": o}
-        if w != "queue":
+        if o.id in known:
             k = known[o.id]
             r.update(outcome=k.outcome, loss=k.loss)
         r["ring"] = ring_hit(x)
@@ -94,7 +120,7 @@ def run(orders: list[Order], outcomes: list[Outcome], blind: bool = False) -> Re
     # simple rules a merchant might use instead, judged later on the same orders
     pins = defaultdict(lambda: [0, 0])
     for r in rows:
-        if r["window"] != "queue":
+        if "outcome" in r:
             pins[r["pincode"]][0] += 1
             pins[r["pincode"]][1] += r["outcome"] != "kept"
     rated = sorted(((l / n, p) for p, (n, l) in pins.items() if n >= 10), reverse=True)
@@ -115,7 +141,7 @@ def run(orders: list[Order], outcomes: list[Outcome], blind: bool = False) -> Re
         if r["cust_lost"]:
             rules["repeat_returner"].add(r["id"])
     return Result(rows, model, t_confirm, t_strong, val, rings.find(orders, outcomes), rules,
-                  time.perf_counter() - t0, cutoff)
+                  time.perf_counter() - t0, cutoff, as_of, mature_by, history)
 
 
 def ring_hit(x: dict) -> bool:
@@ -139,3 +165,70 @@ def summary(rows: list[dict], t_confirm: float | None = None, t_strong: float | 
 
 
 __all__ = ["run", "Result", "RULES", "summary", "gain", "strong", "CONFIRM", "SHIP"]
+
+
+def score_live(res: Result, o: Order) -> dict:
+    """Scores one new order at checkout against everything known, in constant time. Nothing is changed."""
+    f, x = res.history.score(o, commit=False)
+    p = res.model.prob(f)
+    ring = ring_hit(x)
+    a = strong(o.payment) if ring else decide(p, o.payment, res.t_confirm, res.t_strong)
+    contrib = res.model.contributions(f)
+    why = [{"text": reason(n, x), "weight": round(c, 2)} for n, c in contrib if c > 0][:4]
+    calm = [{"text": reason(n, x), "weight": round(c, 2)} for n, c in contrib[::-1] if c < 0][:2]
+    if ring:
+        why.insert(0, {"text": f"Linked group: {x['devices']} accounts on this device", "weight": None})
+    return {"id": o.id, "p": p, "action": a.name, "label": a.label, "ring": ring, "why": why[:4], "calm": calm}
+
+
+def safe_cell(v) -> str:
+    """Spreadsheet-safe text: a cell starting with = + - @ would run as a formula when the CSV is opened in Excel."""
+    v = str(v)
+    return "'" + v if v[:1] in ("=", "+", "-", "@", "\t", "\r") else v
+
+
+def decisions_text(res: Result) -> str:
+    from .api import date_of
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(["order", "date", "risk", "action", "what_to_do", "reason_1", "reason_2", "reason_3"])
+    for r in sorted(res.queue, key=lambda r: -r["p"]):
+        why = [x["text"] for x in r["reasons"]] + ["", "", ""]
+        w.writerow([safe_cell(c) for c in (r["id"], date_of(r["day"]), f"{r['p']:.4f}", r["action"],
+                                           ACTIONS[r["action"]].label, *why[:3])])
+    return buf.getvalue()
+
+
+def monitor(res: Result) -> dict:
+    """Is today's traffic still like the traffic the thresholds were tuned on? Checked without any outcomes."""
+    val = [r for r in res.rows if r["window"] == "val"]
+    q = res.queue
+    if not val or not q:
+        return {"psi": 0.0, "psi_label": "no queue", "val_flag": 0, "queue_flag": 0, "val_cod": 0, "queue_cod": 0,
+                "warnings": []}
+    cuts = sorted(r["p"] for r in val)
+    edges = [cuts[len(cuts) * i // 10] for i in range(1, 10)]
+    def shares(rows):
+        n = [0] * 10
+        for r in rows:
+            n[sum(r["p"] >= e for e in edges)] += 1
+        return [max(c / len(rows), 1e-4) for c in n]
+    a, b = shares(val), shares(q)
+    psi = sum((y - x) * math.log(y / x) for x, y in zip(a, b))
+    flag = lambda rows: sum(r["action"] != "ship" for r in rows) / len(rows)
+    cod = lambda rows: sum(r["payment"] == "cod" for r in rows) / len(rows)
+    out = {"psi": psi, "psi_label": "stable" if psi < .1 else "shifting" if psi < .25 else "shifted",
+           "val_flag": flag(val), "queue_flag": flag(q), "val_cod": cod(val), "queue_cod": cod(q), "warnings": []}
+    if psi >= .25:
+        out["warnings"].append("risk scores have moved a lot since validation: retrain on fresh outcomes before trusting "
+                               "the thresholds")
+    elif psi >= .1:
+        out["warnings"].append("risk scores are drifting from validation: watch the next week's outcomes")
+    if out["queue_flag"] > 1.5 * out["val_flag"] + .02:
+        out["warnings"].append(f"{out['queue_flag']:.0%} of new orders are flagged against {out['val_flag']:.0%} in "
+                               "validation: check for a courier outage, a sale, or a new abuse ring before asking more "
+                               "customers to prepay")
+    days = max(r["day"] for r in q) - res.as_of + 1
+    if days > 21:
+        out["warnings"].append(f"the model is {days} days old: retrain at least every two weeks as outcomes settle")
+    return out

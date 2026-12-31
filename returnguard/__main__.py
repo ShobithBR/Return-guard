@@ -18,20 +18,23 @@ from pathlib import Path
 
 from . import records
 from .generate import generate
-from .pipeline import run
+from .pipeline import decisions_text, monitor, run
 from .policy import ACTIONS
 
 
 def write_queue(res, folder: Path) -> Path:
     folder.mkdir(parents=True, exist_ok=True)
     path = folder / "decisions.csv"
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["order", "risk", "action", "what_to_do", "reason_1", "reason_2", "reason_3"])
-        for r in sorted(res.queue, key=lambda r: -r["p"]):
-            why = [x["text"] for x in r["reasons"]] + ["", "", ""]
-            w.writerow([r["id"], f"{r['p']:.3f}", r["action"], ACTIONS[r["action"]].label, *why[:3]])
+    path.write_text(decisions_text(res), encoding="utf-8")
     return path
+
+
+def say_health(res) -> None:
+    m = monitor(res)
+    print(f"  model health: score drift PSI {m['psi']:.2f} ({m['psi_label']}), flag rate {m['queue_flag']:.1%} now vs "
+          f"{m['val_flag']:.1%} in validation, COD share {m['queue_cod']:.1%} vs {m['val_cod']:.1%}")
+    for w in m["warnings"]:
+        print("  warning: " + w)
 
 
 def main() -> int:
@@ -48,6 +51,8 @@ def main() -> int:
     r.add_argument("folder", type=Path)
     r.add_argument("--out", type=Path, default=Path("out"))
     r.add_argument("--blind", action="store_true", help="drop region features (tier and pincode)")
+    r.add_argument("--new", type=Path, help="a CSV of new orders to decide on, in the orders.csv format")
+    r.add_argument("--as-of", help="go-live date (YYYY-MM-DD); by default the day after the last known outcome")
     s = sub.add_parser("score")
     s.add_argument("folder", type=Path)
     s.add_argument("key", type=Path)
@@ -80,11 +85,26 @@ def main() -> int:
         return 0
     if a.cmd == "run":
         orders, outcomes = records.load(a.folder)
-        res = run(orders, outcomes, blind=a.blind)
+        if a.new:
+            fresh = records.read_orders(a.new.read_text(encoding="utf-8-sig"))
+            clash = {o.id for o in fresh} & {o.id for o in orders}
+            if clash:
+                print(f"error: {len(clash)} new orders reuse ids from the history, for example {sorted(clash)[0]}")
+                return 2
+            orders += fresh
+        try:
+            res = run(orders, outcomes, blind=a.blind, as_of=records.day_of(a.as_of) if a.as_of else None)
+        except ValueError as e:
+            print(f"error: {e}")
+            return 2
+        if a.new:
+            ids = {o.id for o in fresh}
+            res.rows = [r for r in res.rows if r["window"] != "queue" or r["id"] in ids]
         path = write_queue(res, a.out)
         q = res.queue
         flagged = sum(r["action"] != "ship" for r in q)
         print(f"{len(q)} orders in the queue, {flagged} flagged; thresholds {res.t_confirm:.2f} / {res.t_strong:.2f}; {path}")
+        say_health(res)
         return 0
     if a.cmd == "score":
         from .score import evaluate

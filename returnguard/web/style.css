@@ -424,3 +424,11 @@ select option { background: #0f1d20; }
   .checks { grid-template-columns: minmax(0, 1fr); }
   .timeline div small { white-space: normal; }
 }
+
+.t.wait { background: rgba(255, 255, 255, .28); }
+.timeline .wait { background: repeating-linear-gradient(135deg, rgba(255, 255, 255, .06) 0 8px, rgba(255, 255, 255, .02) 8px 16px); border: 1px dashed rgba(255, 255, 255, .25); }
+.health { display: flex; flex-wrap: wrap; gap: var(--s1); align-items: center; color: var(--soft); font-size: var(--t-small); line-height: var(--l-small); }
+.health > span:first-child { flex: 1 1 100%; }
+.pill { display: inline-flex; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--edge); font-size: var(--t-label); line-height: var(--l-label); color: var(--soft); }
+.pill.ok { border-color: rgba(63, 210, 188, .5); color: #8ef0df; }
+.pill.warn { border-color: rgba(255, 143, 107, .55); color: #ffb49c; }

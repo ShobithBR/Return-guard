@@ -58,8 +58,9 @@
   <div class="kpis" id="kpis"></div>
 
   <section class="glass panel timeline-panel" aria-label="How the data is split">
-    <div class="field-head"><h2 class="h3">Split by time, never shuffled</h2><p class="legend"><i class="t fit"></i>Learns<i class="t val"></i>Tunes thresholds<i class="t test"></i>Sealed test</p></div>
+    <div class="field-head"><h2 class="h3">Split by time, never shuffled</h2><p class="legend"><i class="t fit"></i>Learns<i class="t val"></i>Tunes thresholds<i class="t wait"></i>Not settled<i class="t test"></i>Sealed test</p></div>
     <div class="timeline" id="timeline"></div>
+    <div class="health" id="health"></div>
   </section>
 </header>
 
@@ -157,6 +158,7 @@
         <li>Test outcomes are sealed in <code>answer_key.json</code>. Only the scorer reads it, and a test checks that no other module mentions it.</li>
         <li>Features are point-in-time: an outcome counts only from the day the merchant would learn it. A test rewrites future outcomes and checks that past features don't move.</li>
         <li>Thresholds are tuned on validation only. A test removes the queue entirely and checks the model and thresholds are unchanged.</li>
+        <li>The model goes live on a set day and uses only outcomes known by then. Orders too recent for their outcome to have settled are left out of training, so early RTOs can't skew the base rate.</li>
         <li>Precision and recall carry 95% bootstrap intervals, and every headline is repeated on 40 merchants never used in development.</li></ul></div>
       <div class="glass panel"><h3 class="h3">Defence only</h3><ul class="ticks">
         <li>It scores the merchant's own orders and recommends a friendly step: confirm, ask for prepayment, or check by hand. It never cancels an order or blocks a person on its own.</li>
@@ -167,7 +169,8 @@
         <li>The data is synthetic. Real behaviour is messier, and the numbers here are a test of the method, not a promise.</li>
         <li>Savings are expected values under the listed step costs and success rates. A merchant should measure those with an A/B test before trusting the rupee figures.</li>
         <li>RTO is far more predictable at checkout than a later return. Most missed losses are returns.</li>
-        <li>Brand-new rings with no history are caught only through shared devices or addresses. A ring that uses fresh devices and addresses would slip through.</li></ul></div>
+        <li>Brand-new rings with no history are caught only through shared devices or addresses. A ring that uses fresh devices and addresses would slip through.</li>
+        <li>The drift check compares today's scores with validation. It cannot see a change that only shows in outcomes, such as a courier outage, until those outcomes arrive: retrain every week or two.</li></ul></div>
     </div>
   </section>
 </main>

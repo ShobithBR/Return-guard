@@ -5,13 +5,13 @@
 
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3fd2bc?style=flat-square)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-3fd2bc?style=flat-square)
-![Tests](https://img.shields.io/badge/tests-19%20passing-3fd2bc?style=flat-square)
-![Held-out precision](https://img.shields.io/badge/held--out%20precision-57.6%25-3fd2bc?style=flat-square)
-![Held-out recall](https://img.shields.io/badge/held--out%20recall-55.9%25-3fd2bc?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-28%20passing-3fd2bc?style=flat-square)
+![Held-out precision](https://img.shields.io/badge/held--out%20precision-57.8%25-3fd2bc?style=flat-square)
+![Held-out recall](https://img.shields.io/badge/held--out%20recall-55.1%25-3fd2bc?style=flat-square)
 ![Defence only](https://img.shields.io/badge/defence-only-8ab8ff?style=flat-square)
 ![Currency](https://img.shields.io/badge/currency-INR%20%E2%82%B9-8ab8ff?style=flat-square)
 
-![returnguard examiner page: catches 51% of losses and is right 60% of the time it acts](docs/images/hero.jpg)
+![returnguard examiner page: catches 55% of losses and is right 56% of the time it acts](docs/images/hero.jpg)
 
 **Try it in 30 seconds.** There are no packages to install:
 
@@ -52,30 +52,31 @@ own cost.
 
 ## Results on data the model never saw
 
-Every number below comes from a **sealed test fortnight**. The model learns on the oldest orders, the two
-thresholds are tuned on the next block, and only then is the last fortnight scored, against outcomes that live in
-a separate answer key.
+Every number below comes from a **sealed test fortnight**, scored the way a real go-live works. The model goes
+live on 15 December, knowing only the outcomes a merchant would have learned by then. It learns only from orders
+old enough for their outcome to have settled, tunes its two thresholds on the next block, and is then judged on
+the following fortnight, against outcomes kept in a separate answer key.
 
 ### 40 unseen merchants (seeds 5001-5020 and 6001-6020, never used in development)
 
 | | Steady (20 merchants, 62,983 test orders) | Drift (20 merchants, 79,760 test orders) |
 |---|---:|---:|
 | Loss rate in the test fortnight | 32.3% | 33.8% |
-| **Precision**: share of flags that were really sent back | **57.6%** (52.3-65.9%) | **60.7%** (56.1-65.9%) |
-| **Recall**: share of sent-back orders flagged | **55.9%** (48.0-64.5%) | **56.5%** (46.2-64.0%) |
-| AUC | 0.752 (0.733-0.772) | 0.761 (0.738-0.781) |
-| Orders flagged | 31.5% | 31.6% |
-| False-alarm rate on orders that were kept | 19.8% | 18.8% |
-| Losses prevented, per merchant | ₹71,092 | ₹94,827 |
-| **Cost of false positives, per merchant** | **₹28,922** | **₹32,003** |
-| **Net saved, per merchant** | **₹35,634** | **₹53,512** |
-| Net saved per 1,000 orders | ₹11,299 | ₹13,429 |
+| **Precision**: share of flags that were really sent back | **57.8%** (50.5-62.6%) | **61.2%** (53.5-67.8%) |
+| **Recall**: share of sent-back orders flagged | **55.1%** (41.8-72.1%) | **54.1%** (33.5-67.1%) |
+| AUC | 0.752 (0.732-0.771) | 0.753 (0.709-0.777) |
+| Orders flagged | 31.1% | 30.3% |
+| False-alarm rate on orders that were kept | 19.7% | 18.1% |
+| Losses prevented, per merchant | ₹71,570 | ₹92,726 |
+| **Cost of false positives, per merchant** | **₹29,960** | **₹31,945** |
+| **Net saved, per merchant** | **₹34,870** | **₹51,434** |
+| Net saved per 1,000 orders | ₹11,055 | ₹12,904 |
 | Beats the best simple rule on net saved | **20 of 20** | **20 of 20** |
 
 Ranges are the worst and best merchant. "Drift" adds a courier outage in tier-3 pincodes during the test
 fortnight, more abuse rings, some of which only appear in the test fortnight, and 25% more volume. The demo merchant
-(seed 20261215) has its own 95% bootstrap intervals on the page: precision 60.1% (56.9-62.8%) and recall 50.6%
-(47.7-53.3%).
+(seed 20261215) has its own 95% bootstrap intervals on the page: precision 55.8% (52.5-58.5%) and recall 54.5%
+(51.4-57.2%).
 
 ### Against the rules a merchant would write
 
@@ -84,10 +85,10 @@ means over the 20 steady merchants.
 
 | Who gets the step | Precision | Recall | Flags | Net saved |
 |---|---:|---:|---:|---:|
-| **returnguard** | **57.6%** | **55.9%** | 31.5% | **₹35,634** |
+| **returnguard** | **57.8%** | **55.1%** | 31.1% | **₹34,870** |
 | First-time COD orders | 44.6% | 36.8% | 26.6% | ₹12,099 |
-| Customers who sent an order back before | 42.8% | 28.7% | 21.6% | ₹6,797 |
-| COD to the worst 15% of pincodes | 48.7% | 13.9% | 9.2% | ₹6,766 |
+| COD to the worst 15% of pincodes | 48.5% | 13.4% | 9.0% | ₹6,234 |
+| Customers who sent an order back before | 42.5% | 26.0% | 19.7% | ₹5,743 |
 | Every COD order | 40.6% | 67.1% | 53.3% | ₹1,511 |
 | COD orders over ₹1,500 | 45.5% | 29.0% | 20.6% | −₹11,426 |
 
@@ -100,11 +101,11 @@ Pincode tier tracks income and region. A model that uses it asks honest tier-3 c
 
 | False-alarm rate on kept orders | Tier 3 | Metro | Precision | Recall | Net saved |
 |---|---:|---:|---:|---:|---:|
-| With region features | 28.3% | 15.5% | 57.6% | 55.9% | ₹35,634 |
-| **Region-blind** (no tier, no pincode history) | **21.9%** | **20.4%** | 57.2% | 56.1% | ₹33,619 |
+| With region features | 28.3% | 14.7% | 57.8% | 55.1% | ₹34,870 |
+| **Region-blind** (no tier, no pincode history) | **22.0%** | **20.0%** | 57.2% | 55.6% | ₹33,010 |
 
-Dropping region nearly closes the gap, for 0.4 points of precision and about 6% of the savings. Which one to
-ship is the merchant's policy choice. The page shows both side by side for any merchant.
+Dropping region nearly closes the gap, for 0.6 points of precision and about 5% of the savings. Which one to
+ship is the merchant's policy choice: run with `--blind`, or compare both on the page.
 
 ### Abuse rings
 
@@ -114,9 +115,9 @@ addresses alone.
 
 ### Honest error list
 
-- **Returns are harder than RTO.** On the demo merchant, the AUC against kept orders is 0.79 for RTO and 0.70
+- **Returns are harder than RTO.** On the demo merchant, the AUC against kept orders is 0.77 for RTO and 0.71
   for returns. Many returns are decided after delivery, and nothing at checkout predicts them.
-- **About 44% of losses still get through.** returnguard reduces losses; it doesn't remove them.
+- **About 45% of losses still get through.** returnguard reduces losses; it doesn't remove them.
 - **About one in five kept orders gets a step.** Most of those steps are a call or a ₹3 prepayment request, but
   15% of COD customers asked to prepay walk away. That is why false positives cost about 40% of what the
   steps prevent.
@@ -124,12 +125,38 @@ addresses alone.
 - **Rupee figures are expected values** under the step costs above. A merchant should measure those success
   rates and drop-off rates with an A/B test before trusting the savings.
 
+## Ready for a real store: problems found and fixed
+
+Before calling it finished, I checked the project against what would happen on a real merchant's first day. These
+are the problems that review found, and what changed.
+
+| Real-life problem | What would have gone wrong | Fix | Test |
+|---|---|---|---|
+| **Outcomes the merchant didn't know yet** | The synthetic export held outcomes learned after go-live, such as a return on 26 December for an order from 5 December. A real export on 15 December can't contain them, so the earlier numbers were slightly optimistic | Every run now has a go-live day, by default the day after the last known outcome. An outcome dated on or after it is refused, with a message saying why | `test_the_export_holds_only_what_was_known_on_go_live` |
+| **Recent orders look worse than they are** | RTOs come back in about a week, returns and confirmed deliveries later. Among recent orders with a known outcome, losses are over-represented, which pushes the base rate and the thresholds up | The model learns only from orders old enough for any outcome to have settled. That window is measured from the merchant's own data (99th percentile of the delay, 18 days here) | `test_unsettled_orders_are_not_learned_from` |
+| **Slow checkout scoring** | Scoring one order replayed the whole history: about a second at 18,000 orders, and growing with every order | History is kept as running counts. A live order is scored against it without changing it, in about 0.15 ms | `test_a_live_checkout_is_scored_fast_and_changes_nothing` |
+| **A real export doesn't look like the sample** | Real files have dates, raw phone numbers and addresses, "COD", "Tier 3", "Delivered", amounts like "1,499.00", and often no loss column | The readers accept common column names and spellings, parse dates, work out address length and landmark from the text, and estimate the loss when it's missing. Bad rows are reported by line number | `test_a_store_export_reads_back_to_the_same_orders`, `test_store_spellings_and_bad_values_are_explained` |
+| **Personal data in the files** | Raw phone numbers and addresses would sit in memory and could reach the page | Each is replaced on reading by a salted 10-character hash (set `RETURNGUARD_SALT`), so only the link between orders survives | `test_no_raw_phone_or_address_is_kept` |
+| **A decisions file that runs code** | An order id such as `=HYPERLINK(...)` in `decisions.csv` would run as a formula when opened in Excel | Every cell that starts with `=`, `+`, `-` or `@` is written as text | `test_decisions_csv_cannot_run_formulas_in_excel` |
+| **A model nobody watches** | Traffic changes after a sale or a new marketing channel, and the old thresholds then flag too many or too few orders | Every run reports score drift (PSI) against validation and the flag rate now against then, and warns when either moves or the model is over three weeks old | `test_the_health_check_notices_shifted_traffic` |
+
+A sample in the real export format is in [`samples/store-export-format.zip`](samples). The new mode for daily
+use is:
+
+```
+python -m returnguard run history/ --new todays_orders.csv
+```
+
+`history/` holds the past orders and their known outcomes. `todays_orders.csv` holds the new orders to decide on.
+`out/decisions.csv` gets a step and three reasons for each new order, and the terminal prints the health check.
+
 ## How it stays honest
 
 | Guarantee | How it is enforced | Test |
 |---|---|---|
 | The scorer never sees test outcomes | Test outcomes are written only to `answer_key.json`. Only `score.py` reads it | `test_the_scorer_never_reads_the_key_or_the_generator`, `test_test_window_outcomes_are_not_handed_to_the_model` |
 | Features are point-in-time | Orders are replayed in time order. An outcome counts only from the day the merchant would learn it | `test_features_only_use_outcomes_known_before_the_order` rewrites future outcomes and checks that past features don't move |
+| Only what was known on go-live is used | Outcomes on or after the go-live day are refused, and unsettled orders aren't learned from | `test_the_export_holds_only_what_was_known_on_go_live`, `test_unsettled_orders_are_not_learned_from` |
 | Thresholds come from validation only | The test queue is never labelled, so tuning can't touch it | `test_the_queue_does_not_influence_the_model_or_thresholds` removes the queue entirely and gets the same model |
 | False positives are paid for | Every flagged kept order is charged the step's cost plus lost margin | `test_false_positives_are_charged_their_lost_margin` |
 | Beats simple baselines | Five rules, scored on the same orders and costs | `test_held_out_results_are_honest_and_beat_simple_rules` |
@@ -137,85 +164,60 @@ addresses alone.
 
 ## Architecture
 
-GitHub doesn't run scripts in a README. So each block in the diagram is numbered, and **the panel with the same
-number below it opens when you click it**. Each panel says what the block is, how it works, and what it hands on.
+![How returnguard works: inputs feed the features, the model and the ring sentinel; the pipeline decides; the scorer alone reads the sealed key](docs/images/architecture.jpg)
 
-```mermaid
-flowchart TD
-    IN["① Inputs<br/>orders.csv · outcomes.csv"]:::data
-    KEY[("⑧ answer_key.json<br/>sealed test outcomes")]:::sealed
-    F["② features.py<br/>point-in-time replay"]:::step
-    M["③ model.py<br/>logistic regression + reasons"]:::step
-    R["④ rings.py<br/>abuse-ring sentinel"]:::step
-    P["⑤ policy.py<br/>steps, costs, thresholds"]:::step
-    PL["⑥ pipeline.py<br/>split by time, decide"]:::step
-    Q["⑦ Decision queue<br/>step + 3 reasons per order"]:::data
-    S["⑨ score.py<br/>held-out metrics in ₹"]:::judge
-    B["⑩ bench.py<br/>40 unseen merchants"]:::judge
-    W["⑪ server.py + web/<br/>examiner page"]:::ui
-
-    IN --> F --> M --> PL
-    IN --> R --> PL
-    P --> PL
-    PL --> Q --> S
-    KEY -.->|"only the scorer reads it"| S
-    S --> B
-    S --> W
-    Q --> W
-
-    classDef data fill:#12302c,stroke:#3fd2bc,color:#e8f5f2
-    classDef step fill:#14232a,stroke:#8ab8ff,color:#e8f0ff
-    classDef judge fill:#2a1d18,stroke:#ff8f6b,color:#ffeae2
-    classDef sealed fill:#2a1d18,stroke:#ff8f6b,color:#ffeae2,stroke-dasharray:5 4
-    classDef ui fill:#1d1a2e,stroke:#b9a4ff,color:#efeaff
-```
-
-Teal blocks are data, blue blocks are the risk engine, coral blocks are the judge. The dashed line is the only
-place test outcomes enter, and only the scorer is on the other end of it.
+**Tap or click a block's name below to open it.** Each panel says what the block is, how it works, and what it
+hands on. The numbers match the diagram.
 
 <details>
-<summary><b>① Inputs</b>: what the merchant already has</summary>
+<summary><b>1 · Inputs</b>: what the merchant already has</summary>
 
 <br>
 
-**What it is.** There are two CSV files. `orders.csv` has one row per order, with the facts known at checkout:
-when it was placed, payment method, category, value, items, sizes of the same item, discount, coupon, channel,
-pincode and its tier, address length, landmark, whether the phone passed OTP, and when the account was created.
-Phone, device and address are opaque hashed ids, used only to link accounts.
+**What it is.** There are two CSV files.
 
-`outcomes.csv` holds what the merchant has learned so far: `kept`, `rto` or `return`, the **day it learned it**,
-and the rupee loss.
+- `orders.csv` has one row per order, with the facts known at checkout: when it was placed, payment method,
+  category, value, items, sizes of the same item, discount, coupon, channel, pincode and its tier, the address,
+  whether the phone passed OTP, and when the account was created.
+- `outcomes.csv` holds what the merchant has learned so far: `kept`, `rto` or `return`, the **day it learned it**,
+  and the rupee loss.
 
-**How it works.** An order with no outcome row is a new order still to be scored, and it goes to the queue.
-`records.py` reads both files and rejects unknown values with a message that names the column and the value.
-Money is kept in paise as integers, so no rupee figure gets a rounding error.
+**How it works.** A real store export works as it is. The reader accepts common column names (`order_id`,
+`created_at`, `payment_method` and so on), dates, and spellings like "COD", "Tier 3" and "Delivered". It works
+out address length and landmark from the address text, and estimates the loss if there is no loss column. Raw
+phone numbers and addresses are replaced by salted hashes as they are read. Money is kept in paise as integers,
+so no rupee figure gets a rounding error.
 
-**Hands on.** Orders and known outcomes go to ② and ④.
+**Hands on.** Orders and known outcomes go to blocks 2 and 4.
 
 </details>
 
 <details>
-<summary><b>② features.py</b>: 36 facts per order, using only the past</summary>
+<summary><b>2 · features.py</b>: 36 facts per order, using only the past</summary>
 
 <br>
 
 **What it is.** This block turns each order into 36 numbers the model can weigh.
 
-| Group | Examples |
-|---|---|
-| The order itself | COD, tier-3 pincode, apparel, log of value, 3+ items, **several sizes of one item**, discount of 40%+, first-order coupon, placed midnight to 6 am, came from a social-media link |
-| The checkout details | short address, no landmark, phone not verified by OTP, first order, account created that day or the day before |
-| History | the customer's past send-back rate, the pincode's past send-back rate, how much pincode history there is |
-| Links | linked to 3+ accounts, the linked accounts' send-back rate, device shared with another account, address used by several accounts in 30 days, repeat orders from one phone in 24 hours |
-| Crosses | COD × tier 3, COD × first order, COD × unverified phone, apparel × several sizes |
+- **The order itself:** COD, tier-3 pincode, apparel, log of value, 3 or more items, **several sizes of one
+  item**, a discount of 40% or more, a first-order coupon, placed between midnight and 6 am, came from a
+  social-media link.
+- **The checkout details:** short address, no landmark, phone not verified by OTP, first order, account created
+  that day or the day before.
+- **History:** the customer's past send-back rate, the pincode's past send-back rate, and how much pincode
+  history there is.
+- **Links:** linked to 3 or more accounts, the linked accounts' send-back rate, a device shared with another
+  account, an address used by several accounts in 30 days, repeat orders from one phone in 24 hours.
+- **Crosses:** COD × tier 3, COD × first order, COD × unverified phone, apparel × several sizes.
 
-**How it works.** Orders are replayed in time order. Before each order is scored, the block applies **only the
-outcomes whose `known_day` is earlier than the order's day**. So a return that happens next week can't make
+**How it works.** The history is a set of running counts. Before each order is scored, the block applies **only
+the outcomes whose learned day is earlier than the order's day**. So a return that happens next week can't make
 today's order look risky. Rates are smoothed towards the merchant's overall rate, so a customer with one return
-in one order doesn't jump to 100%. A union-find structure joins accounts that share a device or address, and
-tracks each linked group's size and losses.
+in one order doesn't jump to 100%. A union-find structure joins accounts that share a device or address.
 
-**Hands on.** A feature row per order goes to ③, and readable facts per order go to the reason codes.
+At checkout, a new order is scored against the counts without changing them, in about 0.15 ms.
+
+**Hands on.** A row of features per order goes to block 3. The facts behind each feature go to the reason codes.
 
 **Tested by** `test_features_only_use_outcomes_known_before_the_order`, which rewrites every future outcome and
 checks that no past feature changes.
@@ -223,7 +225,7 @@ checks that no past feature changes.
 </details>
 
 <details>
-<summary><b>③ model.py</b>: a risk score and the reasons behind it</summary>
+<summary><b>3 · model.py</b>: a risk score and the reasons behind it</summary>
 
 <br>
 
@@ -242,12 +244,12 @@ of one kurta reads:
 
 The **region-blind** variant drops tier and pincode history, and the page compares the two.
 
-**Hands on.** A score and up to three reasons per order go to ⑥.
+**Hands on.** A score and up to three reasons per order go to block 6.
 
 </details>
 
 <details>
-<summary><b>④ rings.py</b>: groups of accounts acting together</summary>
+<summary><b>4 · rings.py</b>: groups of accounts acting together</summary>
 
 <br>
 
@@ -262,9 +264,9 @@ three of these hold:
 3. it is **too new to judge** (fewer than 3 known outcomes) or **already sends back half its orders**.
 
 Each flag carries its evidence in words, such as *"5 accounts on one device; 12 of 13 known orders sent back"*.
-Before the merchant decides anything about a group, a person looks at it. Nothing is blocked automatically.
+A person looks at a group before the merchant decides anything about it. Nothing is blocked automatically.
 
-**Hands on.** Flagged groups go to ⑥. Their orders get the strong step whatever their score.
+**Hands on.** Flagged groups go to block 6. Their orders get the strong step whatever their score.
 
 **Measured:** across 40 unseen merchants it caught 407 of 460 planted rings, and 410 of the 411 groups it
 flagged were real rings.
@@ -272,87 +274,87 @@ flagged were real rings.
 </details>
 
 <details>
-<summary><b>⑤ policy.py</b>: what to do, and what it costs</summary>
+<summary><b>5 · policy.py</b>: what to do, and what it costs</summary>
 
 <br>
 
-**What it is.** The menu of steps, what each one costs, and the search for the two thresholds.
-
-| Step | Cost | Stops RTO | Stops returns | Genuine customers who walk away |
-|---|---:|---:|---:|---:|
-| Ship as usual | — | — | — | — |
-| Confirm by call or WhatsApp | ₹6 | 30% | 5% | 3% |
-| Ask for prepayment (COD) | ₹3 | 80% | 10% | 15% |
-| Check by hand (prepaid) | ₹40 | 30% | 35% | 3% |
-
-**How it works.** Each order's value under a step is `rupees stopped − step cost` when it really comes back, and
-`− step cost − 35% margin × the chance the customer walks away` when it would have been kept. That second line is
-the **false-positive cost**, and it's charged on every false alarm.
-
-Orders are sorted by risk. Two thresholds are then searched over 201 score percentiles. Orders above the higher
-threshold get the strong step, and orders between the two get a confirmation call. Prefix sums make this search
-of about 40,000 pairs take milliseconds. The pair with the highest net rupees **on the validation window** wins.
-
-**Hands on.** Two thresholds and the step for any score go to ⑥.
-
-</details>
-
-<details>
-<summary><b>⑥ pipeline.py</b>: the time split and the decisions</summary>
-
-<br>
-
-**What it is.** The block that ties the others together.
+**What it is.** The menu of steps, what each one costs, and the search for the two thresholds. The steps and
+their costs are in the table under "The problem" above.
 
 **How it works.**
 
-```
-labelled orders, oldest first  ──►  first 2/3: the model learns   (Oct 1 – Nov 19, 9,691 orders)
-                                    last 1/3: thresholds tuned    (Nov 20 – Dec 14, 4,981 orders)
-orders with no outcome yet     ──►  the queue: scored and decided (Dec 15 – Dec 29, 3,123 orders)
-```
+- If an order really comes back, a step is worth the rupees it stops minus its own cost.
+- If the order would have been kept, the step costs its own price **plus 35% margin × the chance the customer
+  walks away**. That second part is the **false-positive cost**, and it's charged on every false alarm.
 
-Nothing is shuffled, so the model is always judged on a later period than it learned from, the way it would be
-used in a real store. If fewer than 300 orders have a known outcome, or they're all of one kind, it stops with a
-message that says so instead of training a bad model.
+Orders are sorted by risk, and two thresholds are searched over 201 score percentiles. Orders above the higher
+threshold get the strong step, and orders between the two get a confirmation call. Prefix sums make this search
+of about 40,000 pairs take milliseconds. The pair with the highest net rupees **on the validation block** wins.
 
-**Hands on.** For every queue order, a step and up to three reasons go to ⑦.
-
-**Tested by** `test_the_queue_does_not_influence_the_model_or_thresholds`, which deletes the queue and checks that
-the model and thresholds come out identical.
+**Hands on.** Two thresholds, and the step for any score, go to block 6.
 
 </details>
 
 <details>
-<summary><b>⑦ Decision queue</b>: what the merchant acts on</summary>
+<summary><b>6 · pipeline.py</b>: go-live, the time split and the decisions</summary>
+
+<br>
+
+**What it is.** The block that ties the others together, the way a merchant would on go-live day.
+
+**How it works.** It splits the orders by time, never by shuffling. On the demo merchant:
+
+| Window | Orders | Dates | Used for |
+|---|---:|---|---|
+| Learn | 7,291 | 1 Oct – 8 Nov | fitting the model |
+| Tune | 3,797 | 9 Nov – 26 Nov | choosing the two thresholds |
+| Not settled yet | 3,584 | 27 Nov – 14 Dec | nothing: outcomes still arriving |
+| New orders | 3,123 | 15 Dec – 29 Dec | decided, then judged against the sealed key |
+
+The go-live day is the day after the last outcome the merchant knew. "Settled" means older than the time
+outcomes take to arrive, measured from the merchant's own data (18 days here). If fewer than 300 settled orders
+have a known outcome, or they are all of one kind, it stops with a message instead of training a bad model.
+
+It also runs a **health check**. It compares today's risk scores with the validation block (PSI) and the share of
+orders flagged then and now, and it warns when traffic has shifted or the model is over three weeks old.
+
+**Hands on.** For every new order, a step and up to three reasons go to block 7.
+
+**Tested by** `test_the_queue_does_not_influence_the_model_or_thresholds`, which deletes the new orders and checks
+that the model and thresholds come out identical, and `test_unsettled_orders_are_not_learned_from`.
+
+</details>
+
+<details>
+<summary><b>7 · Decision queue</b>: what the merchant acts on</summary>
 
 <br>
 
 **What it is.** The output a merchant uses: every new order with its risk, its step and its reasons, riskiest
-first. The CLI writes it to `out/decisions.csv`. The web page lists it and lets you download it.
+first. The command line writes it to `out/decisions.csv`. The web page lists it and lets you download it.
 
-```
-order,risk,action,what_to_do,reason_1,reason_2,reason_3
-OD117155,0.978,prepay,Ask for UPI prepayment or a token advance,3 sizes of the same item in the cart,COD with an unverified phone,COD on a first order
-```
+| order | risk | step | reason 1 | reason 2 | reason 3 |
+|---|---:|---|---|---|---|
+| OD117155 | 0.99 | Ask for prepayment | 3 sizes of the same item in the cart | COD with an unverified phone | COD to a tier-3 pincode |
 
-On the demo merchant, 859 of 3,123 new orders get a step: 506 are asked to prepay, 187 get a confirmation call
-and 166 get a manual check. The other 2,264 ship as usual.
+On the demo merchant, 997 of 3,123 new orders get a step: 566 are asked to prepay, 248 get a confirmation call
+and 183 get a manual check. The other 2,126 ship as usual.
 
 </details>
 
 <details>
-<summary><b>⑧ answer_key.json</b>: the sealed truth</summary>
+<summary><b>8 · answer_key.json</b>: the sealed truth</summary>
 
 <br>
 
-**What it is.** The real outcome of every queue order, plus the planted abuse rings. The generator writes it, and
-**only the scorer reads it**.
+**What it is.** The real outcome of every new order in the test fortnight, plus the planted abuse rings. The
+generator writes it, and **only the scorer reads it**.
 
 **How it works.** The synthetic merchant (`generate.py`) has hidden customer types: honest customers, size
 bracketers, serial returners, COD refusers and rings. It also has a Diwali spike, and optionally a courier outage.
-Outcomes in the test fortnight are written only to this file, never to `outcomes.csv`. For your own data, you can
-upload a key in the same shape, or leave it out and get the queue without a score.
+Its `outcomes.csv` holds only what a merchant would know on go-live day. Test outcomes, and outcomes that arrive
+later, go only into this file. For your own data, you can upload a key in the same shape, or leave it out and get
+the queue without a score.
 
 **Tested by** `test_the_scorer_never_reads_the_key_or_the_generator`, which fails if any engine module mentions the
 key or the generator, and `test_test_window_outcomes_are_not_handed_to_the_model`.
@@ -360,30 +362,33 @@ key or the generator, and `test_test_window_outcomes_are_not_handed_to_the_model
 </details>
 
 <details>
-<summary><b>⑨ score.py</b>: the judge, in rupees</summary>
+<summary><b>9 · score.py</b>: the judge, in rupees</summary>
 
 <br>
 
-**What it is.** It compares the queue's decisions with the sealed key and reports everything a sceptical examiner
-would ask for.
+**What it is.** It compares the decisions with the sealed key and reports everything a sceptical examiner would
+ask for. On the demo merchant:
 
-| Measure | On the demo merchant |
+| Measure | Result |
 |---|---|
-| Precision with a 95% bootstrap interval (300 resamples) | 60.1% (56.9–62.8%) |
-| Recall with a 95% bootstrap interval | 50.6% (47.7–53.3%) |
-| AUC, average precision, Brier score | 0.746, PR curve, 0.182 |
-| Losses prevented, **false-positive cost** (step cost + lost margin), still lost, net | ₹62,598 · **₹21,047** · ₹2,34,068 · ₹35,388 |
-| Five simple rules on the same orders and costs | best rule nets ₹12,807 |
-| Fairness by tier and by payment | flag rate, false-alarm rate, precision, recall |
-| Calibration in 10 bands | predicted against actual |
-| Rings caught against rings planted | 8 of 9, all flags real |
+| Precision, with a 95% bootstrap interval (300 resamples) | 55.8% (52.5–58.5%) |
+| Recall, with a 95% bootstrap interval | 54.5% (51.4–57.2%) |
+| AUC · Brier score | 0.734 · 0.186 |
+| Losses prevented | ₹66,493 |
+| **False-positive cost** (step cost + lost margin) | **₹22,033** |
+| Still lost | ₹2,30,172 |
+| Net saved | ₹37,803, against ₹12,807 for the best rule |
+| Rings caught | 8 of 9, every flag a real ring |
 
-**Hands on.** A report to ⑩ and ⑪.
+It also reports fairness by tier and by payment (flag rate, false-alarm rate, precision and recall), and
+calibration in 10 bands.
+
+**Hands on.** A report to blocks 10 and 11.
 
 </details>
 
 <details>
-<summary><b>⑩ bench.py</b>: is it luck?</summary>
+<summary><b>10 · bench.py</b>: is it luck?</summary>
 
 <br>
 
@@ -391,22 +396,22 @@ would ask for.
 (seeds 5001–5020) and 20 with drift (seeds 6001–6020: a tier-3 courier outage, more rings, new rings only in
 the test fortnight, and 25% more volume). Each merchant is scored with and without region features.
 
-**How it works.** Merchants run in parallel processes, and all 40 take about 100 seconds. It reports the mean,
-the worst and best merchant, and how often the model beats the best rule. It beat the best rule on 40 of 40.
-The result is saved to `out/benchmark.json`, which the page shows.
+**How it works.** Merchants run in parallel processes, and all 40 take under 2 minutes. It reports the mean, the
+worst and best merchant, and how often the model beats the best rule: 40 of 40. The result is saved to
+`out/benchmark.json`, which the page shows.
 
 </details>
 
 <details>
-<summary><b>⑪ server.py + web/</b>: the examiner page</summary>
+<summary><b>11 · server.py + web/</b>: the examiner page</summary>
 
 <br>
 
 **What it is.** A local web server, written with the Python standard library only, and a single page with no
-frameworks.
+frameworks. It works on a phone too.
 
-**How it works.** The page asks the server to generate or read a merchant, then draws the answer. Python does
-the training, tuning and scoring. The page computes one thing itself: the live threshold slider. It replays the
+**How it works.** The page asks the server to generate or read a merchant, then draws the answer. Python does the
+training, tuning and scoring. The page computes one thing itself: the live threshold slider. It replays the
 held-out orders with the same cost rule as `policy.py`, and it matches the backend to the rupee.
 
 The server answers only on `127.0.0.1`, refuses any other Host header, serves only files inside `web/`, and caps
@@ -420,10 +425,12 @@ uploads at 12 MB. See the [web app setup guide](docs/web-app-setup.md).
 python -m returnguard serve                  # the examiner web app
 python -m returnguard demo                   # generate the demo merchant, score it, benchmark 40 merchants
 python -m returnguard run data/input         # score any folder with orders.csv and outcomes.csv
+python -m returnguard run history/ --new todays_orders.csv   # daily use: decide on new orders
+python -m returnguard run data/input --blind  # the region-blind model
 python -m returnguard score data/input data/answer_key.json
-python -m returnguard bench --merchants 20   # 20 steady + 20 drift merchants, about 100 seconds
+python -m returnguard bench --merchants 20   # 20 steady + 20 drift merchants, under 2 minutes
 python -m returnguard samples                # rewrite the sample sets in samples/
-python -m pytest                             # 19 tests
+python -m pytest                             # 28 tests
 ```
 
 On Windows you can double-click `start-web.bat`. On macOS or Linux, run `./start-web.sh`.
@@ -446,12 +453,19 @@ The page also works on a phone, and it accepts your own files: a [sample zip](sa
 
 ### Input format
 
-`orders.csv`: `id, day, hour, customer, phone, device, address, pincode, tier, payment, category, value, items, sizes,
-discount, coupon, channel, address_len, landmark, otp, account_day`. Phone, device and address are opaque
-hashed ids. `value` is in rupees.
+`orders.csv` needs an order id, a date (`day` as a number, or `date` / `created_at` as a date or date-time), a
+customer id, pincode, tier, payment method, category and value. Optional columns are hour, phone, device, address,
+items, sizes, discount, coupon, channel, otp and the account's creation date. When a column is missing, a neutral
+default is used.
 
-`outcomes.csv`: `order, outcome, known_day, loss`. The outcome is `kept`, `rto` or `return`. `known_day` is the day
-the merchant learned it. Orders without an outcome form the queue to score.
+Common names and spellings are accepted: `order_id`, `created_at`, `payment_method`, `amount`, "COD", "Cash on
+Delivery", "Tier 1", "Tier 3", "Credit Card", and amounts like "1,499.00". Raw phone numbers and addresses are
+hashed as they are read, and address length and landmark are worked out from the text.
+
+`outcomes.csv` needs `order`, `outcome` (`kept` / `delivered`, `rto` / `returned to origin`, `return` /
+`returned`) and the day or date the merchant learned it. `loss` is optional: without it the loss is estimated from
+the shipping zone, the payment method and the value. Orders placed from the go-live day on, with no outcome, are the
+new orders to decide on.
 
 ## Defence only
 
@@ -466,6 +480,8 @@ how to evade detection. The synthetic generator exists only to produce labelled 
   real store. The generator's hidden behaviour (honest customers, bracketers, serial returners, COD refusers and
   rings) is in `generate.py` for anyone to inspect.
 - **The costs are assumptions.** They are listed in the table above and on the page. Change them in `policy.py`.
+- **The health check can't see a change that only shows in outcomes**, such as a courier outage in one region,
+  until those outcomes arrive. Retrain every week or two.
 - **A ring that uses fresh devices and addresses** would not be linked, and would be scored like any other new
   customer.
 - **The model is linear.** A tree ensemble might score higher, at the cost of simpler reason codes and no
@@ -487,8 +503,8 @@ returnguard/
   server.py     the local web server (127.0.0.1 only)
   api.py        the JSON the page draws
   web/          the examiner page
-tests/          19 tests
-samples/        four sample sets, as folders and zips
+tests/          28 tests
+samples/        five sample sets, as folders and zips, one in a real store export format
 data/, out/     the demo merchant, its decisions and the saved benchmark
 docs/           the web app setup guide and screenshots
 ```

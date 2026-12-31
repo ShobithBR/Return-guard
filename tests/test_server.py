@@ -76,3 +76,9 @@ def test_bad_uploads_explain_themselves(url):
     assert code == 400 and "different files" in d["error"]
     code, d = post(url, "/api/run", {"per_day": 5})
     assert code == 400
+
+
+def test_a_store_export_uploads_and_scores(url):
+    files = sample_set("store-export-format")
+    code, d = post(url, "/api/upload", files)
+    assert code == 200 and d["test"]["orders"] > 0 and d["monitor"]["psi_label"]

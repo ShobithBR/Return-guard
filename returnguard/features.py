@@ -42,60 +42,72 @@ class Links:
         self.lost[a] += self.lost.pop(b, 0)
 
 
-def build(orders: list[Order], outcomes: list[Outcome]) -> tuple[list[dict], list[dict]]:
-    """Returns, for every order in time order: its feature values and the facts behind them (for reasons)."""
-    orders = sorted(orders, key=lambda o: (o.day, o.hour, o.id))
-    by_id = {o.id: o for o in orders}
-    arriving = sorted((r for r in outcomes if r.order in by_id), key=lambda r: r.known_day)
-    nxt = 0
-    cust = defaultdict(lambda: {"orders": 0, "known": 0, "lost": 0})
-    pin = defaultdict(lambda: [0, 0])
-    seen_known, seen_lost = 0, 0
-    dev_acc, addr_last, phone_days = defaultdict(set), defaultdict(dict), defaultdict(deque)
-    owner_dev, owner_addr = {}, {}
-    links = Links()
-    feats, facts = [], []
-    for o in orders:
-        while nxt < len(arriving) and arriving[nxt].known_day < o.day:
-            r = arriving[nxt]
-            nxt += 1
-            src = by_id[r.order]
-            lost = r.outcome != "kept"
-            c = cust[src.customer]
-            c["known"] += 1
-            c["lost"] += lost
-            pin[src.pincode][0] += 1
-            pin[src.pincode][1] += lost
-            seen_known += 1
-            seen_lost += lost
-            root = links.find(src.customer)
-            links.known[root] += 1
-            links.lost[root] += lost
+class History:
+    """Everything the merchant knows at one moment: customer, pincode and linked-account history.
 
-        # link this customer to anyone who used the same device or address before
-        links.find(o.customer)
-        if o.device in owner_dev:
-            links.union(o.customer, owner_dev[o.device])
-        else:
-            owner_dev[o.device] = o.customer
-        if o.address in owner_addr:
-            links.union(o.customer, owner_addr[o.address])
-        else:
-            owner_addr[o.address] = o.customer
-        dev_acc[o.device].add(o.customer)
-        last = addr_last[o.address]
-        last[o.customer] = o.day
+    `add(outcome)` applies an outcome the day the merchant learns it. `score(order)` turns an order into its
+    features using only that history. With `commit=True` the order then joins the history (that is how orders
+    are replayed); with `commit=False` nothing changes, which is how a live checkout is scored in constant time.
+    """
+
+    def __init__(self):
+        self.cust = defaultdict(lambda: {"orders": 0, "known": 0, "lost": 0})
+        self.pin = defaultdict(lambda: [0, 0])
+        self.seen_known = self.seen_lost = 0
+        self.dev_acc, self.addr_last, self.phone_days = defaultdict(set), defaultdict(dict), defaultdict(deque)
+        self.owner_dev, self.owner_addr = {}, {}
+        self.links = Links()
+        self.by_id: dict[str, Order] = {}
+
+    def add(self, r: Outcome) -> None:
+        src = self.by_id.get(r.order)
+        if src is None:
+            return
+        lost = r.outcome != "kept"
+        c = self.cust[src.customer]
+        c["known"] += 1
+        c["lost"] += lost
+        self.pin[src.pincode][0] += 1
+        self.pin[src.pincode][1] += lost
+        self.seen_known += 1
+        self.seen_lost += lost
+        root = self.links.find(src.customer)
+        self.links.known[root] += 1
+        self.links.lost[root] += lost
+
+    def score(self, o: Order, commit: bool = True) -> tuple[dict, dict]:
+        L = self.links
+        if commit:
+            self.by_id[o.id] = o
+            L.find(o.customer)
+            for owner, key in ((self.owner_dev, o.device), (self.owner_addr, o.address)):
+                if key in owner:
+                    L.union(o.customer, owner[key])
+                else:
+                    owner[key] = o.customer
+            self.dev_acc[o.device].add(o.customer)
+            self.addr_last[o.address][o.customer] = o.day
+            pd = self.phone_days[o.phone]
+            while pd and o.day - pd[0] > 1:
+                pd.popleft()
+            pd.append(o.day)
+            root = L.find(o.customer)
+            size, ck, cl = L.size[root], L.known[root], L.lost[root]
+            devices = len(self.dev_acc[o.device])
+            last = self.addr_last[o.address]
+            phone_n = len(pd)
+        else:  # the same numbers, worked out without touching any state
+            roots = {L.find(x) for x in (o.customer, self.owner_dev.get(o.device), self.owner_addr.get(o.address))
+                     if x is not None and x in L.parent}
+            size = sum(L.size[r] for r in roots) + (o.customer not in L.parent)
+            ck, cl = sum(L.known[r] for r in roots), sum(L.lost[r] for r in roots)
+            devices = len(self.dev_acc.get(o.device, set()) | {o.customer})
+            last = dict(self.addr_last.get(o.address, {})) | {o.customer: o.day}
+            phone_n = sum(1 for d in self.phone_days.get(o.phone, ()) if o.day - d <= 1) + 1
         on_addr = sum(1 for d in last.values() if o.day - d <= 30)
-        pd = phone_days[o.phone]
-        while pd and o.day - pd[0] > 1:
-            pd.popleft()
-        pd.append(o.day)
-
-        prior = (seen_lost + 6) / (seen_known + 20)
-        c = cust[o.customer]
-        pk, pl = pin[o.pincode]
-        root = links.find(o.customer)
-        size, ck, cl = links.size[root], links.known[root], links.lost[root]
+        prior = (self.seen_lost + 6) / (self.seen_known + 20)
+        c = self.cust[o.customer] if commit or o.customer in self.cust else {"orders": 0, "known": 0, "lost": 0}
+        pk, pl = self.pin[o.pincode] if o.pincode in self.pin else (0, 0)
         first = c["orders"] == 0
         cod = o.payment == "cod"
         f = {
@@ -114,16 +126,39 @@ def build(orders: list[Order], outcomes: list[Outcome]) -> tuple[list[dict], lis
             "cust_rate": (c["lost"] + 2 * prior) / (c["known"] + 2),
             "pin_rate": (pl + 20 * prior) / (pk + 20), "pin_seen": math.log1p(pk),
             "linked": size >= 4, "cluster_rate": (cl + 3 * prior) / (ck + 3) if size > 1 else prior,
-            "device_shared": len(dev_acc[o.device]) >= 2, "address_shared": on_addr >= 2,
-            "phone_repeat": len(pd) >= 2,
+            "device_shared": devices >= 2, "address_shared": on_addr >= 2,
+            "phone_repeat": phone_n >= 2,
             "cod_tier3": cod and o.tier == "tier3", "cod_first": cod and first, "cod_otp": cod and not o.otp,
             "apparel_sizes": o.category == "apparel" and o.sizes > 1,
         }
-        feats.append({k: float(v) for k, v in f.items()})
-        facts.append({"order": o, "first": first, "cust_known": c["known"], "cust_lost": c["lost"], "pin_known": pk,
-                      "pin_lost": pl, "cluster": size, "cluster_known": ck, "cluster_lost": cl,
-                      "devices": len(dev_acc[o.device]), "on_addr": on_addr, "phone_24h": len(pd), "prior": prior})
-        c["orders"] += 1
+        x = {"order": o, "first": first, "cust_known": c["known"], "cust_lost": c["lost"], "pin_known": pk,
+             "pin_lost": pl, "cluster": size, "cluster_known": ck, "cluster_lost": cl,
+             "devices": devices, "on_addr": on_addr, "phone_24h": phone_n, "prior": prior}
+        if commit:
+            c["orders"] += 1
+        return {k: float(v) for k, v in f.items()}, x
+
+
+def build(orders: list[Order], outcomes: list[Outcome], history: History | None = None) -> tuple[list[dict], list[dict]]:
+    """Returns, for every order in time order: its feature values and the facts behind them (for reasons).
+
+    Pass a History to keep it afterwards: it then holds everything known, ready to score the next order.
+    """
+    orders = sorted(orders, key=lambda o: (o.day, o.hour, o.id))
+    ids = {o.id for o in orders}
+    arriving = sorted((r for r in outcomes if r.order in ids), key=lambda r: r.known_day)
+    h = history if history is not None else History()
+    nxt = 0
+    feats, facts = [], []
+    for o in orders:
+        while nxt < len(arriving) and arriving[nxt].known_day < o.day:
+            h.add(arriving[nxt])
+            nxt += 1
+        f, x = h.score(o)
+        feats.append(f)
+        facts.append(x)
+    for r in arriving[nxt:]:   # outcomes learned after the last order still count for the next one
+        h.add(r)
     return feats, facts
 
 

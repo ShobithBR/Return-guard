@@ -68,7 +68,8 @@ def generate(seed: int, per_day: int = 160, drift: bool = False) -> tuple[list[O
             members.append(cid)
         rings.append({"id": f"R{r + 1}", "members": members, "start": start, "test_only": start >= TRAIN_DAYS + VAL_DAYS})
 
-    orders, outcomes, key = [], [], {"test": {}, "rings": rings, "type": {}}
+    LIVE = TRAIN_DAYS + VAL_DAYS     # go-live day: the first day of the sealed test fortnight
+    orders, outcomes, key = [], [], {"test": {}, "later": {}, "rings": rings, "type": {}}
     pool, cum = [], []
     ring_customers = [c for c in customers if c["type"] == "ring"]
     oid = 100000
@@ -157,8 +158,58 @@ def generate(seed: int, per_day: int = 160, drift: bool = False) -> tuple[list[O
             r = Outcome(o.id, outcome, known, loss)
             if window(day) == "test":
                 key["test"][o.id] = {"outcome": outcome, "loss": loss, "known_day": known}
+            elif known < LIVE:
+                outcomes.append(r)       # what the merchant's export on the go-live day really contains
             else:
-                outcomes.append(r)
-    key["meta"] = {"seed": seed, "per_day": per_day, "drift": drift, "start": str(START), "orders": len(orders),
+                key["later"][o.id] = {"outcome": outcome, "loss": loss, "known_day": known}
+    key["meta"] = {"live_day": LIVE, "seed": seed, "per_day": per_day, "drift": drift, "start": str(START), "orders": len(orders),
                    "train_days": TRAIN_DAYS, "val_days": VAL_DAYS}
     return orders, outcomes, key
+
+
+def as_real_export(orders: list[Order], outcomes: list[Outcome]) -> tuple[str, str]:
+    """The same orders written the way a Shopify or Unicommerce export looks: dates instead of day numbers, raw
+    (made-up) phone numbers and addresses, shop spellings like "COD" and "Tier 3", outcomes like "Delivered", and
+    no loss column. The reader must turn this back into exactly the same decisions."""
+    import csv
+    import io
+    from datetime import datetime, timedelta
+
+    def stamp(day: int, hour: int | None = None) -> str:
+        t = datetime(START.year, START.month, START.day) + timedelta(days=day, hours=hour or 0)
+        return t.strftime("%Y-%m-%d %H:%M") if hour is not None else t.strftime("%Y-%m-%d")
+
+    phones, places = {}, {}
+
+    def phone(h: str) -> str:   # one made-up number per hashed phone, never two the same
+        return "+91 9" + str(100000000 + phones.setdefault(h, len(phones)) * 7919 % 900000000).zfill(9)
+
+    def address(h: str, length: int, landmark: int) -> str:
+        # one written form per address (the first order's), as a saved address book would give
+        if h in places:
+            return places[h]
+        n = len(places)
+        head = (f"Near {('Ganesh Temple', 'City Mall', 'Bus Stand', 'Post Office')[n % 4]}, " if landmark else "")
+        body = f"Flat {n + 1}, " + head + f"Block {chr(65 + n % 26)}, Ward {n % 40 + 1}, Main Road Extension Colony"
+        body = (body + " Layout Area Phase Two Sector Nine" * 3)[:length]
+        places[h] = body[:-1] + "x" if body[-1] in " ," else body
+        return places[h]
+
+    pay = {"cod": "COD", "upi": "UPI", "card": "Credit Card", "wallet": "Wallet"}
+    tier = {"metro": "Tier 1", "tier2": "Tier 2", "tier3": "Tier 3"}
+    word = {"kept": "Delivered", "rto": "RTO", "return": "Returned"}
+    a, b = io.StringIO(), io.StringIO()
+    w = csv.writer(a, lineterminator="\n")
+    w.writerow(["order_id", "created_at", "customer_id", "mobile", "device_id", "shipping_address", "pincode", "tier",
+                "payment_method", "category", "amount", "items", "sizes", "discount", "coupon", "channel", "otp",
+                "account_created"])
+    for o in orders:
+        w.writerow([o.id, stamp(o.day, o.hour), o.customer, phone(o.phone), o.device,
+                    address(o.address, o.address_len, o.landmark), o.pincode, tier[o.tier], pay[o.payment],
+                    o.category.title(), f"{o.value // 100:,}.{o.value % 100:02d}", o.items, o.sizes, o.discount, o.coupon,
+                    o.channel, o.otp, stamp(o.account_day)])
+    w = csv.writer(b, lineterminator="\n")
+    w.writerow(["order_id", "outcome", "known_on"])
+    for r in outcomes:
+        w.writerow([r.order, word[r.outcome], stamp(r.known_day)])
+    return a.getvalue(), b.getvalue()

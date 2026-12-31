@@ -57,7 +57,7 @@ scoring the test.
 
 | Section | What it shows | What to try |
 |---|---|---|
-| **Hero** | Precision and recall with 95% intervals, net saved and the cost of false positives, all on the sealed test fortnight. Below it, how the 90 days were split by time | Change orders per day, the seed, or **Drift**, and press **Run merchant** |
+| **Hero** | Precision and recall with 95% intervals, net saved and the cost of false positives, all on the sealed test fortnight. Below it, how the 90 days were split by time (including the recent orders whose outcome hasn't settled, which are left out), the go-live day, and the model's health check | Change orders per day, the seed, or **Drift**, and press **Run merchant** |
 | **Trade-off** | A precision-recall curve over the test orders, the confusion matrix, and the rupees at the chosen threshold. The ring marks the threshold chosen on validation | Drag the slider, or click the curve. **Back to the validated threshold** resets it |
 | **Money** | Losses, what the steps prevented, both halves of the false-positive cost (the step itself, and customers who walked away), and what was still lost. The table lists every cost assumption | Compare RTO and returns: RTO is much easier to catch |
 | **Rules** | Five simple rules scored on the same orders with the same costs | Notice that prepay-for-every-COD barely breaks even |
@@ -84,13 +84,16 @@ Open the **Your files** tab in the hero panel.
 | `festive-quarter.zip` | the demo merchant: 160 orders a day with a Diwali spike |
 | `outage-and-rings.zip` | the same merchant with a courier outage and new abuse rings in the test fortnight |
 | `large-brand.zip` | 300 orders a day: a large upload |
+| `store-export-format.zip` | `small-shop` written the way a real store export looks: dates, raw phone numbers and addresses, "COD", "Tier 3", "Delivered", and no loss column |
 
 Each sample zip holds `orders.csv`, `outcomes.csv` and `answer_key.json`. With the key, the page scores the queue
 exactly as for a synthetic run. Without the key, you get the queue, the reasons and the rings, but no precision or
 recall, because nothing says what really happened.
 
-To use your own data, write `orders.csv` and `outcomes.csv` in the format the README describes. Orders that have no
-row in `outcomes.csv` form the queue to score. At least 300 orders need a known outcome to train on. The upload
+To use your own data, export `orders.csv` and `outcomes.csv` from your store. The reader accepts common column
+names, dates and spellings (see the README's input format), and hashes raw phone numbers and addresses as it
+reads them. Orders placed from the go-live day on (the day after the last known outcome), with no outcome, are the
+new orders to decide on. At least 300 settled orders need a known outcome to train on. The upload
 limit is 12 MB, so zip larger files first.
 
 ## 6. Troubleshooting
@@ -108,7 +111,7 @@ limit is 12 MB, so zip larger files first.
 ## 7. For developers
 
 ```
-python -m pytest            # 19 tests, about 15 seconds
+python -m pytest            # 28 tests, about 20 seconds
 python -m returnguard demo  # rewrite data/, out/decisions.csv and out/benchmark.json
 ```
 

@@ -16,10 +16,8 @@ from pathlib import Path
 
 from . import records
 from .api import date_of, payload
-from .features import build, reason
-from .generate import generate
-from .pipeline import ring_hit, run
-from .policy import ACTIONS, decide, strong
+from .generate import as_real_export, generate
+from .pipeline import decisions_text, run, score_live
 from .records import Order
 from .score import evaluate
 
@@ -34,6 +32,8 @@ SAMPLES = {  # name: (seed, orders per day, drift, what it shows)
     "festive-quarter": (20261215, 160, False, "the demo merchant: 160 orders a day with a Diwali spike"),
     "outage-and-rings": (20261215, 160, True, "the same merchant with a courier outage and new abuse rings in the test fortnight"),
     "large-brand": (777, 300, False, "300 orders a day: a large upload"),
+    "store-export-format": (101, 60, False, "small-shop as a real store export: dates, raw phone numbers and addresses, "
+                                            "\"COD\", \"Tier 3\", \"Delivered\", and no loss column"),
 }
 
 
@@ -44,6 +44,9 @@ class BadInput(ValueError):
 def sample_set(name: str) -> dict:
     seed, per_day, drift, _ = SAMPLES[name]
     orders, outcomes, key = generate(seed, per_day, drift)
+    if name == "store-export-format":
+        o, u = as_real_export(orders, outcomes)
+        return {"orders": o, "outcomes": u, "answer_key": json.dumps(key)}
     with tempfile.TemporaryDirectory() as tmp:
         records.save(orders, outcomes, Path(tmp))
         out = {f: (Path(tmp) / f"{f}.csv").read_text(encoding="utf-8") for f in FILES}
@@ -125,7 +128,8 @@ class State:
         if missing:
             raise BadInput("Missing " + " and ".join(f"{m}.csv" for m in missing) + ".")
         try:
-            orders, outcomes = records.read_orders(body["orders"]), records.read_outcomes(body["outcomes"])
+            orders, outcomes = records.read_orders(body["orders"]), None
+            outcomes = records.read_outcomes(body["outcomes"], orders)
         except (KeyError, ValueError, TypeError, IndexError) as e:
             raise BadInput(f"Could not read the files ({type(e).__name__}: {e}). Download a sample set to see the format.")
         if len({o.id for o in orders}) != len(orders):
@@ -140,7 +144,7 @@ class State:
                 raise BadInput("answer_key.json is not an answer key from returnguard.")
             known = {r.order for r in outcomes}
             queue = {o.id for o in orders} - known
-            if not ids or ids != queue:
+            if not ids or not ids <= queue:
                 raise BadInput("answer_key.json belongs to different files. Upload the key from the same sample set, or leave it out.")
         return self._finish(orders, outcomes, key, {"kind": "upload", "scored": key is not None, "orders": len(orders)})
 
@@ -202,31 +206,15 @@ class State:
         o = Order("YOUR-ORDER", day, hour, cust, "your-phone", device, address, pin, tier, payment,
                   category, value, items, sizes, disc, "WELCOME" if cust == "NEW-CUSTOMER" else "", channel, alen, landmark,
                   otp, since)
-        feats, facts = build(orders + [o], outcomes)
-        i = next(k for k, x in enumerate(facts) if x["order"].id == "YOUR-ORDER")
-        f, x = feats[i], facts[i]
-        p = res.model.prob(f)
-        ring = ring_hit(x)
-        a = strong(payment) if ring else decide(p, payment, res.t_confirm, res.t_strong)
-        why = [{"text": reason(n, x), "weight": round(c, 2)} for n, c in res.model.contributions(f) if c > 0][:4]
-        calm = [{"text": reason(n, x), "weight": round(c, 2)} for n, c in res.model.contributions(f)[::-1] if c < 0][:2]
-        if ring:
-            why.insert(0, {"text": f"Linked group: {x['devices']} accounts on this device", "weight": None})
-        return {"p": p, "action": a.name, "label": a.label, "ring": ring, "why": why[:4], "calm": calm,
-                "thresholds": {"confirm": res.t_confirm, "strong": res.t_strong}, "pincode": pin,
-                "date": date_of(day)}
+        r = score_live(res, o)
+        return r | {"thresholds": {"confirm": res.t_confirm, "strong": res.t_strong}, "pincode": pin, "date": date_of(day)}
 
     def decisions_csv(self) -> str:
         with self.lock:
             data = self.data
         if not data:
             raise BadInput("Run a merchant first.")
-        res = data[3]
-        lines = ["order,date,risk,action,what_to_do,reason_1,reason_2,reason_3"]
-        for r in sorted(res.queue, key=lambda r: -r["p"]):
-            why = [x["text"].replace(",", ";") for x in r["reasons"]] + ["", "", ""]
-            lines.append(",".join([r["id"], date_of(r["day"]), f"{r['p']:.4f}", r["action"], ACTIONS[r["action"]].label, *why[:3]]))
-        return "\n".join(lines) + "\n"
+        return decisions_text(data[3])
 
     def start_bench(self, body: dict) -> dict:
         with self.lock:

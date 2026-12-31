@@ -15616,6 +15616,11788 @@
    "known_day": 95
   }
  },
+ "later": {
+  "OD111331": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111334": {
+   "outcome": "return",
+   "loss": 45870,
+   "known_day": 76
+  },
+  "OD111386": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD111392": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD111393": {
+   "outcome": "return",
+   "loss": 119670,
+   "known_day": 76
+  },
+  "OD111424": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111455": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD111461": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD111490": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111492": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111493": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111495": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111508": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111530": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111531": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111540": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111547": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111551": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111560": {
+   "outcome": "return",
+   "loss": 100020,
+   "known_day": 76
+  },
+  "OD111582": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD111590": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111601": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111616": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD111619": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111620": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD111643": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111665": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111681": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111685": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111686": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111691": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111694": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111704": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111706": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD111709": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111719": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111727": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111728": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111732": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD111733": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111740": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 78
+  },
+  "OD111748": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111750": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111753": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111758": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111772": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111773": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD111786": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111788": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 77
+  },
+  "OD111789": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD111791": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111795": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111798": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111802": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111806": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD111807": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD111808": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111815": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111817": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 76
+  },
+  "OD111821": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111823": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111838": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111846": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111850": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111856": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111859": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111873": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111876": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111878": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111879": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 76
+  },
+  "OD111884": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD111889": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD111890": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111892": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111893": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111898": {
+   "outcome": "return",
+   "loss": 76380,
+   "known_day": 77
+  },
+  "OD111902": {
+   "outcome": "return",
+   "loss": 105570,
+   "known_day": 76
+  },
+  "OD111909": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111913": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111914": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111916": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD111917": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111920": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111926": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111928": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111931": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111935": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111938": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111939": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111940": {
+   "outcome": "return",
+   "loss": 111150,
+   "known_day": 78
+  },
+  "OD111941": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111942": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111945": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111946": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111947": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111953": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111954": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111956": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111957": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 76
+  },
+  "OD111961": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111965": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD111967": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD111969": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111972": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111973": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111977": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD111978": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD111980": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD111981": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111983": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD111986": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111990": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD111998": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112000": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112001": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112003": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112006": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112011": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112013": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112015": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112020": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112025": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112026": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112027": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD112034": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD112035": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112037": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112038": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112039": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112040": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112041": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112043": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112044": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112045": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112046": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD112056": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112058": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112059": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112060": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD112061": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112062": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD112063": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112070": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112073": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112074": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112079": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112081": {
+   "outcome": "return",
+   "loss": 53280,
+   "known_day": 76
+  },
+  "OD112082": {
+   "outcome": "return",
+   "loss": 59190,
+   "known_day": 80
+  },
+  "OD112084": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112085": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112086": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112092": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112093": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112094": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112097": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112102": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD112105": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112108": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112109": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112112": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD112116": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112119": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112120": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112121": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112124": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112126": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112127": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112131": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112133": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112134": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD112135": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112136": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD112139": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112141": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112144": {
+   "outcome": "return",
+   "loss": 56820,
+   "known_day": 80
+  },
+  "OD112149": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112154": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD112158": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112160": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112161": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112162": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD112169": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112170": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112172": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112173": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112176": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112178": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112182": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112184": {
+   "outcome": "return",
+   "loss": 64170,
+   "known_day": 80
+  },
+  "OD112186": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112187": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 77
+  },
+  "OD112188": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112189": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112190": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112192": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112194": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112195": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112197": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112201": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112202": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112209": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112213": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112215": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112218": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112220": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112224": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112226": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112227": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112229": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112231": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112232": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112233": {
+   "outcome": "return",
+   "loss": 45510,
+   "known_day": 75
+  },
+  "OD112234": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112238": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112239": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112240": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112241": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112242": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112244": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112248": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112249": {
+   "outcome": "return",
+   "loss": 78870,
+   "known_day": 78
+  },
+  "OD112253": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112256": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112258": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112260": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112263": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112265": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112270": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112271": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112272": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112274": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112275": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112276": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112279": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112280": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD112285": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112286": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112287": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112290": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112293": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112294": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112295": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112299": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112300": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112301": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112303": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112306": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112308": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112310": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112314": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112318": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD112319": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112322": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112326": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112328": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112331": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112333": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112334": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112338": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112342": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112344": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112346": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112347": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112348": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112350": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112353": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112355": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112356": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112358": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112362": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112364": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD112365": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112366": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112368": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112371": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112372": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112375": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112377": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112378": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112381": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112383": {
+   "outcome": "return",
+   "loss": 68580,
+   "known_day": 80
+  },
+  "OD112386": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112388": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD112389": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112395": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112396": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112398": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112400": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112401": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112402": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112403": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112405": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112412": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112415": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112420": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112423": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112424": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD112430": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112431": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112432": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112434": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112436": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112437": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112438": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112439": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112442": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112444": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112445": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112446": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112447": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112450": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112456": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112460": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112461": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112464": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 76
+  },
+  "OD112468": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112469": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112470": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112472": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112474": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112476": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112477": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112478": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD112479": {
+   "outcome": "return",
+   "loss": 56550,
+   "known_day": 76
+  },
+  "OD112480": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112481": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112482": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112483": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112487": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112488": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112491": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112492": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112494": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112496": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112497": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD112498": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD112499": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112500": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112501": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112504": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD112505": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112507": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD112508": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112509": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112510": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112512": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112513": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112514": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112515": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112516": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112518": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112519": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112520": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112521": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112524": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112525": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112526": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112527": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112530": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112532": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD112533": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112535": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112536": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112537": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112539": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112540": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112541": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112542": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112544": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112547": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112548": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112549": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112551": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112555": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112557": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112558": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112559": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112560": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112561": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112563": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112564": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112565": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112568": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112569": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112571": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112573": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112574": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112576": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112577": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112578": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112579": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112580": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112584": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112585": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112586": {
+   "outcome": "return",
+   "loss": 139590,
+   "known_day": 82
+  },
+  "OD112588": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112589": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD112591": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112594": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112595": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112596": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112597": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112598": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112600": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112601": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112602": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112604": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112605": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112606": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112608": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112610": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112612": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112614": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD112615": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112616": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112617": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112619": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112620": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112621": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112622": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD112623": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112624": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112627": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112628": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112629": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD112630": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112631": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD112632": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112633": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112635": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112638": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112639": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112640": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112645": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112646": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112647": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112650": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112651": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112652": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112653": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112654": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112658": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112659": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112661": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112663": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112664": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112665": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112666": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112667": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112668": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112670": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112671": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112672": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD112673": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112674": {
+   "outcome": "return",
+   "loss": 68430,
+   "known_day": 80
+  },
+  "OD112675": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112676": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112678": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112679": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112680": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112683": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112684": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112685": {
+   "outcome": "return",
+   "loss": 43560,
+   "known_day": 75
+  },
+  "OD112687": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 75
+  },
+  "OD112688": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112690": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112691": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112692": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112693": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112694": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112695": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112696": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112697": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112698": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112699": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112700": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112701": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112702": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112703": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112704": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112705": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112706": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112707": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112708": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112710": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112711": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112713": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112714": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112716": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112719": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112720": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112721": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112722": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112723": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112727": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 83
+  },
+  "OD112728": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112729": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112730": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 77
+  },
+  "OD112731": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112733": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112735": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112736": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD112737": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112739": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112741": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112742": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112743": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112744": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112745": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112746": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112748": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112750": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD112752": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112755": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112756": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112757": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112758": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112761": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112762": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112763": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112764": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112767": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD112768": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112769": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112771": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112772": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112773": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD112776": {
+   "outcome": "return",
+   "loss": 78120,
+   "known_day": 80
+  },
+  "OD112777": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112778": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112779": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112780": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112782": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112784": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112786": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112787": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112789": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112790": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112791": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112793": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112794": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112795": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112796": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112797": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112798": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112799": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112800": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112801": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112802": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112803": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112805": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD112806": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD112807": {
+   "outcome": "return",
+   "loss": 57750,
+   "known_day": 81
+  },
+  "OD112809": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112810": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112811": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112812": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112813": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112814": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112815": {
+   "outcome": "return",
+   "loss": 52980,
+   "known_day": 75
+  },
+  "OD112816": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112817": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112818": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112819": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112821": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112822": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112823": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112824": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112825": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112829": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112830": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112831": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 83
+  },
+  "OD112832": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112833": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112834": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112835": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112836": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 77
+  },
+  "OD112837": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112838": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112839": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112841": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112842": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112843": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112844": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112845": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112846": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112847": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD112848": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112849": {
+   "outcome": "return",
+   "loss": 60720,
+   "known_day": 77
+  },
+  "OD112851": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112853": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112854": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112855": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112856": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112857": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112858": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD112859": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112860": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112861": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112862": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD112865": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112866": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD112867": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112869": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112871": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112872": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112873": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112875": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112878": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112879": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112880": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112881": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112882": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112883": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112884": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112885": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112887": {
+   "outcome": "return",
+   "loss": 124830,
+   "known_day": 81
+  },
+  "OD112888": {
+   "outcome": "return",
+   "loss": 88200,
+   "known_day": 75
+  },
+  "OD112889": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 83
+  },
+  "OD112890": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112891": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD112892": {
+   "outcome": "return",
+   "loss": 57540,
+   "known_day": 84
+  },
+  "OD112893": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112894": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112897": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112898": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112901": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112902": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112903": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112904": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112905": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112906": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112907": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112908": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112909": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD112910": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112911": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112912": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112913": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD112914": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112915": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112916": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112919": {
+   "outcome": "return",
+   "loss": 34110,
+   "known_day": 84
+  },
+  "OD112920": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112921": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112922": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112923": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112924": {
+   "outcome": "return",
+   "loss": 54090,
+   "known_day": 82
+  },
+  "OD112926": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112927": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112928": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112929": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD112931": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112932": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD112933": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD112934": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD112936": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112937": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD112938": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD112939": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112940": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD112941": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112942": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112943": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112944": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD112945": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD112946": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112947": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112948": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD112949": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD112950": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112951": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD112952": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112953": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112954": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112955": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112956": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112957": {
+   "outcome": "return",
+   "loss": 43530,
+   "known_day": 84
+  },
+  "OD112958": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD112959": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112960": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112961": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112962": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112963": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD112964": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112965": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112966": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD112967": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD112968": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112969": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112971": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112972": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112973": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112974": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD112975": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112977": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112978": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112979": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD112980": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD112981": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112982": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112983": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112984": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112985": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112986": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112987": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD112988": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112989": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD112990": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD112992": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD112993": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD112994": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD112996": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD112997": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD112998": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD112999": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113000": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113001": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113002": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113003": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113004": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 84
+  },
+  "OD113005": {
+   "outcome": "return",
+   "loss": 50490,
+   "known_day": 76
+  },
+  "OD113007": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 78
+  },
+  "OD113008": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113009": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113010": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113011": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD113013": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113014": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113016": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 84
+  },
+  "OD113017": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD113018": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113019": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113020": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113021": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113022": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113023": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113024": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113025": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD113026": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113027": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113028": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113030": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD113031": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113032": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113033": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD113034": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113035": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113036": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113037": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113038": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113039": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113041": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113042": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113043": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD113044": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113045": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113046": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113047": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113048": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113049": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113050": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113051": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113052": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD113053": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD113054": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD113055": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113056": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113057": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113058": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113059": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113060": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD113061": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113062": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD113063": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113064": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD113065": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD113066": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 75
+  },
+  "OD113067": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113069": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD113071": {
+   "outcome": "return",
+   "loss": 58770,
+   "known_day": 82
+  },
+  "OD113072": {
+   "outcome": "return",
+   "loss": 81420,
+   "known_day": 76
+  },
+  "OD113073": {
+   "outcome": "return",
+   "loss": 53700,
+   "known_day": 84
+  },
+  "OD113074": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113075": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113076": {
+   "outcome": "return",
+   "loss": 41760,
+   "known_day": 80
+  },
+  "OD113077": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113078": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD113079": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113080": {
+   "outcome": "return",
+   "loss": 55380,
+   "known_day": 79
+  },
+  "OD113081": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113082": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113083": {
+   "outcome": "return",
+   "loss": 39540,
+   "known_day": 83
+  },
+  "OD113085": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113086": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113087": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113088": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113089": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD113090": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113091": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113092": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113093": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113094": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113095": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113096": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD113097": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD113098": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113099": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113100": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113101": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113102": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113103": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113104": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113105": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113106": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113107": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD113108": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113109": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113110": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113112": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113113": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113114": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 77
+  },
+  "OD113115": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113116": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113117": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD113118": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113119": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113120": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113121": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113122": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113123": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113124": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113125": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113126": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113127": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113128": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 76
+  },
+  "OD113129": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113131": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113132": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113133": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113134": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113135": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113136": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113137": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113138": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113139": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113140": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113141": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113142": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113143": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113144": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113145": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD113146": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113147": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113148": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113149": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113150": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113151": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD113153": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113154": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113155": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD113156": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113158": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD113159": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113160": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113161": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113162": {
+   "outcome": "return",
+   "loss": 93900,
+   "known_day": 76
+  },
+  "OD113163": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113164": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 85
+  },
+  "OD113165": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD113166": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113167": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD113168": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113169": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113171": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113172": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113173": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113174": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 77
+  },
+  "OD113175": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113176": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113177": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113178": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113179": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113181": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113182": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113183": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113184": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113185": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113187": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113188": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113189": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113190": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113191": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD113192": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113193": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113194": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113195": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113196": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113197": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113198": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113199": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113200": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113201": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113202": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113203": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113204": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113205": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113207": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113208": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113209": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113210": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113211": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD113212": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD113213": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD113214": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD113216": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113217": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113218": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113219": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113220": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113221": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD113222": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113223": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113224": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113226": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113227": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113228": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113229": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113230": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113231": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113232": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113233": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113234": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113235": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD113236": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD113237": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113238": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 75
+  },
+  "OD113239": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD113240": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113241": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113242": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 76
+  },
+  "OD113243": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 81
+  },
+  "OD113244": {
+   "outcome": "return",
+   "loss": 95460,
+   "known_day": 78
+  },
+  "OD113245": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113246": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 78
+  },
+  "OD113247": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113248": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD113249": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD113250": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113251": {
+   "outcome": "return",
+   "loss": 78030,
+   "known_day": 75
+  },
+  "OD113252": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113253": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113254": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD113255": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113257": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113258": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113259": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113260": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113261": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113262": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113263": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113264": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD113265": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113266": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113267": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113268": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113269": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113270": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113271": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113272": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113273": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113274": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113275": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113276": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 75
+  },
+  "OD113277": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113278": {
+   "outcome": "return",
+   "loss": 62280,
+   "known_day": 79
+  },
+  "OD113279": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113280": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113281": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113282": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113283": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113284": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113285": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113286": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113287": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113288": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113289": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113290": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113291": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113292": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113293": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 76
+  },
+  "OD113294": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113295": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113296": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113297": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD113298": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113299": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113300": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113301": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113302": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113303": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113304": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113305": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113306": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113307": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113308": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113309": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113310": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113311": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113312": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD113313": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113314": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113315": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113316": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113317": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113318": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113319": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113320": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113321": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113322": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113323": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113324": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113325": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113326": {
+   "outcome": "return",
+   "loss": 66960,
+   "known_day": 75
+  },
+  "OD113328": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113329": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113330": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113331": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113332": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113333": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113334": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD113335": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113336": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113337": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113338": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113339": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113340": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113341": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113342": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 84
+  },
+  "OD113343": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113344": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113345": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113347": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113348": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113349": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113350": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113351": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD113352": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113353": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113354": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113355": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113356": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113357": {
+   "outcome": "return",
+   "loss": 39990,
+   "known_day": 78
+  },
+  "OD113358": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113359": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113360": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113361": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113362": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113363": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113364": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113365": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD113366": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113367": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113368": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113369": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113370": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113371": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113372": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113373": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113375": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113377": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113378": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113380": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113381": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113382": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD113383": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113384": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113385": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD113386": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD113387": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 84
+  },
+  "OD113388": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD113389": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113390": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113391": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113392": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113393": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113394": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113395": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113396": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113398": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113399": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113400": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113401": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113402": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113403": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113404": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113405": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113406": {
+   "outcome": "return",
+   "loss": 78300,
+   "known_day": 78
+  },
+  "OD113407": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113408": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113409": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113410": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113411": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113412": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113413": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113414": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113415": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113416": {
+   "outcome": "return",
+   "loss": 38760,
+   "known_day": 76
+  },
+  "OD113417": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD113418": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113419": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113420": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113421": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113422": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113423": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113424": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113426": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113427": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113428": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113429": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113430": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113431": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113432": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113433": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113435": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113436": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113437": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113438": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113439": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113440": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113441": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113442": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113443": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113444": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113445": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113447": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113448": {
+   "outcome": "return",
+   "loss": 73680,
+   "known_day": 78
+  },
+  "OD113449": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113450": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 77
+  },
+  "OD113451": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113452": {
+   "outcome": "return",
+   "loss": 118740,
+   "known_day": 78
+  },
+  "OD113453": {
+   "outcome": "return",
+   "loss": 93600,
+   "known_day": 84
+  },
+  "OD113454": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 76
+  },
+  "OD113455": {
+   "outcome": "return",
+   "loss": 197100,
+   "known_day": 80
+  },
+  "OD113456": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113457": {
+   "outcome": "return",
+   "loss": 89370,
+   "known_day": 85
+  },
+  "OD113459": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113460": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113461": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113462": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 84
+  },
+  "OD113463": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113464": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 77
+  },
+  "OD113465": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113466": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113467": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113468": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113469": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113470": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113471": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113472": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113473": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD113474": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113475": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113476": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113477": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113478": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113479": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113480": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113481": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113482": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD113484": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113485": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113486": {
+   "outcome": "return",
+   "loss": 93420,
+   "known_day": 82
+  },
+  "OD113487": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113488": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 84
+  },
+  "OD113489": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113490": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113491": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113492": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD113493": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113494": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113495": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113496": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113497": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113498": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113499": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113500": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113501": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113502": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113503": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113504": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113505": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD113506": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113507": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD113508": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113509": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113510": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113511": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113512": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113513": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113514": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113515": {
+   "outcome": "return",
+   "loss": 91350,
+   "known_day": 83
+  },
+  "OD113516": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113517": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113518": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113519": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113520": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD113521": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113522": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113523": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113524": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113525": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113526": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113527": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 75
+  },
+  "OD113528": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113529": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD113530": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113531": {
+   "outcome": "return",
+   "loss": 49620,
+   "known_day": 76
+  },
+  "OD113532": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113533": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113534": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113535": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113536": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 77
+  },
+  "OD113537": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113539": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113540": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113541": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113542": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113543": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113544": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113545": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113546": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD113547": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD113548": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113549": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113550": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113551": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113552": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113553": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113554": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113555": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 85
+  },
+  "OD113556": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113557": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113558": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113559": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113560": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD113562": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113563": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113564": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113565": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113566": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113567": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113568": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113569": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113570": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113571": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD113572": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113573": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113574": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD113575": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 77
+  },
+  "OD113576": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113577": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113578": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113579": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113580": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113581": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113582": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113583": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113584": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113585": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113586": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 79
+  },
+  "OD113587": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113588": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113589": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD113590": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 77
+  },
+  "OD113591": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113592": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113593": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD113594": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113596": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD113597": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113598": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113599": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113600": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113601": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113602": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113603": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113604": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113605": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113606": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113607": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113608": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113609": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113610": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113611": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 79
+  },
+  "OD113612": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113613": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113614": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113615": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113616": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113617": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113618": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD113619": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113620": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113621": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD113622": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD113623": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113624": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113625": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD113626": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113627": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113628": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 75
+  },
+  "OD113629": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113630": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113631": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113632": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD113633": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 78
+  },
+  "OD113634": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113635": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113636": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD113637": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113638": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD113639": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 77
+  },
+  "OD113640": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113641": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD113642": {
+   "outcome": "return",
+   "loss": 153450,
+   "known_day": 81
+  },
+  "OD113643": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113644": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113645": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113646": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113647": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD113648": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113649": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD113650": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD113651": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113652": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD113653": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113654": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113655": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113656": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113657": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113658": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113659": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113660": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113661": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 85
+  },
+  "OD113662": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 75
+  },
+  "OD113663": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113664": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD113665": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113666": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113667": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113668": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD113669": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113670": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113671": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113672": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD113673": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113674": {
+   "outcome": "rto",
+   "loss": 13875,
+   "known_day": 79
+  },
+  "OD113675": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113676": {
+   "outcome": "return",
+   "loss": 110340,
+   "known_day": 77
+  },
+  "OD113677": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113678": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113679": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113680": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD113681": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113682": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113683": {
+   "outcome": "return",
+   "loss": 37860,
+   "known_day": 86
+  },
+  "OD113684": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113685": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113686": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113687": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 78
+  },
+  "OD113688": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113689": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 81
+  },
+  "OD113690": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113691": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 87
+  },
+  "OD113692": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113693": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 80
+  },
+  "OD113694": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 77
+  },
+  "OD113695": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113696": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113697": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113698": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113699": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD113700": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113701": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 86
+  },
+  "OD113702": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113703": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113704": {
+   "outcome": "return",
+   "loss": 68370,
+   "known_day": 79
+  },
+  "OD113705": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD113706": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113707": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD113708": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113709": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113710": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113711": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113712": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113713": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113714": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113715": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113716": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113717": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113718": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113719": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113720": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113721": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113722": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113723": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113724": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD113725": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113726": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113727": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD113728": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 87
+  },
+  "OD113729": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113730": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113731": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113732": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 84
+  },
+  "OD113733": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113734": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113735": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113736": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113737": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113738": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113739": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113740": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113741": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113742": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD113743": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113744": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113745": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113746": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113747": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 87
+  },
+  "OD113748": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 81
+  },
+  "OD113749": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113750": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 86
+  },
+  "OD113751": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113752": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113753": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD113754": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113755": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113756": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD113757": {
+   "outcome": "return",
+   "loss": 39510,
+   "known_day": 82
+  },
+  "OD113758": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113759": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113760": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD113761": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD113762": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113763": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD113764": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD113765": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113766": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113767": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113768": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113769": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113770": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113771": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113772": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113773": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113774": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113775": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD113776": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113777": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113778": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113779": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113780": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD113781": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD113782": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113783": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113784": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113785": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113786": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113787": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD113788": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113789": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113790": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113791": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113792": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113793": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD113794": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113795": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113796": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD113797": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113798": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113799": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD113800": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113801": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113802": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113803": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD113804": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113805": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113806": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113807": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113808": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113809": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113810": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113811": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 80
+  },
+  "OD113812": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD113813": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113814": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113815": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113816": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113817": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113818": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD113819": {
+   "outcome": "return",
+   "loss": 119970,
+   "known_day": 86
+  },
+  "OD113820": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113821": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113822": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113823": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113824": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 83
+  },
+  "OD113825": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113826": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113827": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 81
+  },
+  "OD113828": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113829": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113830": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113831": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113832": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113833": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113834": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 75
+  },
+  "OD113835": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113836": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113837": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113838": {
+   "outcome": "return",
+   "loss": 50100,
+   "known_day": 83
+  },
+  "OD113839": {
+   "outcome": "return",
+   "loss": 57420,
+   "known_day": 78
+  },
+  "OD113840": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113841": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113842": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113843": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113844": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113845": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113846": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD113847": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 79
+  },
+  "OD113848": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD113849": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113850": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 87
+  },
+  "OD113851": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113852": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113853": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113854": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113855": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113856": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113857": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113858": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 77
+  },
+  "OD113859": {
+   "outcome": "return",
+   "loss": 97050,
+   "known_day": 84
+  },
+  "OD113860": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 88
+  },
+  "OD113861": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD113862": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD113863": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD113864": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD113865": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113866": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113867": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113868": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113869": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113870": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113871": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD113872": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113873": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD113874": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113875": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113876": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113877": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113878": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113879": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD113880": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113881": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113882": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113883": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113884": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113885": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 76
+  },
+  "OD113886": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113887": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113888": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113889": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 79
+  },
+  "OD113890": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 87
+  },
+  "OD113891": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD113892": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113893": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD113894": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113895": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113896": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113897": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113898": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113899": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113900": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113901": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD113902": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD113903": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113904": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113905": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113906": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113907": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113908": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113909": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD113910": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113911": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113912": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113913": {
+   "outcome": "return",
+   "loss": 72870,
+   "known_day": 80
+  },
+  "OD113914": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113915": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113916": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113917": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD113918": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113919": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD113920": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113921": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD113922": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113923": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113924": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD113925": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113926": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113927": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD113928": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113929": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113930": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113931": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113932": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD113933": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113934": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD113935": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113936": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113937": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113938": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113939": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113940": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113941": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113942": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113943": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD113944": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD113945": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113946": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113947": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD113948": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD113949": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113950": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113951": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113952": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113953": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113954": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113955": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113956": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113957": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113958": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113959": {
+   "outcome": "return",
+   "loss": 51990,
+   "known_day": 81
+  },
+  "OD113960": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113961": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113962": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD113963": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113964": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113965": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD113966": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD113967": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113968": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113969": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113970": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113971": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113972": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113973": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD113974": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD113975": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113976": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113977": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113978": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113979": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 78
+  },
+  "OD113980": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 82
+  },
+  "OD113981": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113982": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113983": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 78
+  },
+  "OD113984": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD113985": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD113986": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113987": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD113988": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD113989": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD113990": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113991": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113992": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 81
+  },
+  "OD113993": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113994": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD113995": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD113996": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 86
+  },
+  "OD113997": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD113998": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD113999": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114000": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD114001": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114002": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114003": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114004": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114005": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD114006": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114007": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114008": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114009": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 78
+  },
+  "OD114010": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD114011": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD114012": {
+   "outcome": "return",
+   "loss": 54960,
+   "known_day": 81
+  },
+  "OD114013": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114014": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114015": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114016": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114017": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114018": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114019": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114020": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114021": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD114022": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114023": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114024": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114025": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114026": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD114027": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114028": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD114029": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114030": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114031": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD114032": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD114033": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114034": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD114035": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD114036": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD114037": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114038": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114039": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114040": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114041": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD114042": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD114043": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114044": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114045": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 86
+  },
+  "OD114046": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114047": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 76
+  },
+  "OD114048": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 80
+  },
+  "OD114049": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114050": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114051": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114052": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114053": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114054": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114055": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114056": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114057": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD114058": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD114059": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114060": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD114061": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114062": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114063": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114064": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114065": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114066": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114067": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114068": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114069": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114070": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD114071": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114072": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 76
+  },
+  "OD114073": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD114074": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114075": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114076": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114077": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114078": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 80
+  },
+  "OD114079": {
+   "outcome": "return",
+   "loss": 118410,
+   "known_day": 84
+  },
+  "OD114080": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114081": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 89
+  },
+  "OD114082": {
+   "outcome": "return",
+   "loss": 96390,
+   "known_day": 88
+  },
+  "OD114083": {
+   "outcome": "return",
+   "loss": 58440,
+   "known_day": 79
+  },
+  "OD114084": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD114085": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 88
+  },
+  "OD114086": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114087": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114088": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD114089": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114090": {
+   "outcome": "return",
+   "loss": 39090,
+   "known_day": 79
+  },
+  "OD114091": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114092": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114093": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114094": {
+   "outcome": "return",
+   "loss": 64890,
+   "known_day": 79
+  },
+  "OD114095": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 78
+  },
+  "OD114096": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114097": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114098": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114099": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114100": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114101": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114102": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114103": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114104": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 77
+  },
+  "OD114105": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114106": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114107": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 88
+  },
+  "OD114108": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD114109": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114110": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114111": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 88
+  },
+  "OD114112": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114113": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114114": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 79
+  },
+  "OD114115": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114116": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114117": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114118": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114119": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114120": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114121": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD114122": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114123": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 80
+  },
+  "OD114124": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114125": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114126": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 78
+  },
+  "OD114127": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114128": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 79
+  },
+  "OD114129": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 78
+  },
+  "OD114130": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD114131": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114132": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 87
+  },
+  "OD114133": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114134": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD114135": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114136": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114137": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114138": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114139": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114140": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114141": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114142": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114143": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114144": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114145": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114146": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114147": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114148": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114149": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114150": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114151": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 81
+  },
+  "OD114152": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 77
+  },
+  "OD114153": {
+   "outcome": "return",
+   "loss": 64470,
+   "known_day": 79
+  },
+  "OD114154": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114155": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114156": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114157": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114158": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114159": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114160": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114161": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 90
+  },
+  "OD114162": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114163": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114164": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114165": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114166": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114167": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114168": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114169": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114170": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD114171": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114172": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114173": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114174": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114175": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114176": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114177": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 80
+  },
+  "OD114178": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114179": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114180": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 89
+  },
+  "OD114181": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114182": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD114183": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114184": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114185": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114186": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114187": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114188": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114189": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114190": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114191": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114192": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114193": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114194": {
+   "outcome": "rto",
+   "loss": 13875,
+   "known_day": 83
+  },
+  "OD114195": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 77
+  },
+  "OD114196": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 82
+  },
+  "OD114197": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114198": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114199": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114200": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114201": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114202": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114203": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114204": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 85
+  },
+  "OD114205": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD114206": {
+   "outcome": "rto",
+   "loss": 13875,
+   "known_day": 79
+  },
+  "OD114207": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114208": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114209": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114210": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114211": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114212": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 81
+  },
+  "OD114213": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 78
+  },
+  "OD114214": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114215": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114216": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114217": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD114218": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114219": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114220": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114221": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114222": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114223": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114224": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114225": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114226": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114227": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114228": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114229": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114230": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114231": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114232": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD114233": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114234": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD114235": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114236": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114237": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD114238": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114239": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114240": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114241": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114242": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114243": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 89
+  },
+  "OD114244": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114245": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 82
+  },
+  "OD114246": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD114247": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114248": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114249": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114250": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114251": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD114252": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114253": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114254": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114255": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114256": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 90
+  },
+  "OD114257": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 81
+  },
+  "OD114258": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114259": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114260": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114261": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114262": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114263": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114264": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114265": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114266": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114267": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114268": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114269": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 79
+  },
+  "OD114270": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114271": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 77
+  },
+  "OD114272": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 79
+  },
+  "OD114273": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114274": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114275": {
+   "outcome": "return",
+   "loss": 84930,
+   "known_day": 80
+  },
+  "OD114276": {
+   "outcome": "return",
+   "loss": 118800,
+   "known_day": 89
+  },
+  "OD114277": {
+   "outcome": "return",
+   "loss": 140880,
+   "known_day": 81
+  },
+  "OD114278": {
+   "outcome": "rto",
+   "loss": 13875,
+   "known_day": 80
+  },
+  "OD114279": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114280": {
+   "outcome": "return",
+   "loss": 83370,
+   "known_day": 80
+  },
+  "OD114281": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114282": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114283": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114284": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114285": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114286": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114287": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114288": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114289": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114290": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114291": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114292": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114293": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114294": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114295": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114296": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114297": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114298": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 90
+  },
+  "OD114299": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114300": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114301": {
+   "outcome": "return",
+   "loss": 86700,
+   "known_day": 89
+  },
+  "OD114302": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114303": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114304": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114305": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 91
+  },
+  "OD114306": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114307": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114308": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114309": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114310": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114311": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114312": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114313": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 90
+  },
+  "OD114314": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114315": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD114316": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 89
+  },
+  "OD114317": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114318": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114319": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114320": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114321": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 85
+  },
+  "OD114322": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114323": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114324": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 82
+  },
+  "OD114325": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114326": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114327": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 81
+  },
+  "OD114328": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114329": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114330": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114331": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114332": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114333": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 80
+  },
+  "OD114334": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114335": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114336": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114337": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114338": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 83
+  },
+  "OD114339": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114340": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114341": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114342": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114343": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114344": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114345": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114346": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114347": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114348": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114349": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114350": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114351": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114352": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114353": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114354": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 82
+  },
+  "OD114355": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114356": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114357": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 87
+  },
+  "OD114358": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114359": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114360": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114361": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114362": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114363": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114364": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114365": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114366": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 80
+  },
+  "OD114367": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114368": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114369": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114370": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114371": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 91
+  },
+  "OD114372": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114373": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 87
+  },
+  "OD114374": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114375": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 86
+  },
+  "OD114376": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114377": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114378": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114379": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114380": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 84
+  },
+  "OD114381": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114382": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114383": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114384": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114385": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114386": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114387": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 88
+  },
+  "OD114388": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114389": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114390": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114391": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114392": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114393": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 86
+  },
+  "OD114394": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114395": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD114396": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114397": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114398": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114399": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD114400": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114401": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114402": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114403": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114404": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114405": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114406": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD114407": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114408": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114409": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114410": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114411": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114412": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114413": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD114414": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114415": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114416": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114417": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114418": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114419": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114420": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114421": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114422": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 82
+  },
+  "OD114423": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 78
+  },
+  "OD114424": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114425": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114426": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114427": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114428": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114429": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 84
+  },
+  "OD114430": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114431": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114432": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD114433": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114434": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114435": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114436": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114437": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114438": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114439": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114440": {
+   "outcome": "return",
+   "loss": 52140,
+   "known_day": 83
+  },
+  "OD114441": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114442": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 83
+  },
+  "OD114443": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114444": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114445": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114446": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114447": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114448": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114449": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 78
+  },
+  "OD114450": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114451": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD114452": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114453": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114454": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 91
+  },
+  "OD114455": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114456": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114457": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114458": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114459": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114460": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114461": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114462": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 89
+  },
+  "OD114463": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 82
+  },
+  "OD114464": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD114465": {
+   "outcome": "return",
+   "loss": 67290,
+   "known_day": 84
+  },
+  "OD114466": {
+   "outcome": "return",
+   "loss": 74640,
+   "known_day": 89
+  },
+  "OD114467": {
+   "outcome": "return",
+   "loss": 59970,
+   "known_day": 90
+  },
+  "OD114468": {
+   "outcome": "return",
+   "loss": 110610,
+   "known_day": 87
+  },
+  "OD114469": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 91
+  },
+  "OD114470": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 91
+  },
+  "OD114471": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 92
+  },
+  "OD114472": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114473": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114474": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114475": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114476": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114477": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 84
+  },
+  "OD114478": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114479": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD114480": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114481": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114482": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114483": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 83
+  },
+  "OD114484": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114485": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114486": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114487": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114488": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114489": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114490": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114491": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114492": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114493": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114494": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114495": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114496": {
+   "outcome": "rto",
+   "loss": 17250,
+   "known_day": 80
+  },
+  "OD114497": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114498": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114499": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 84
+  },
+  "OD114500": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114501": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114502": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114503": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114504": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114505": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114506": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114507": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 80
+  },
+  "OD114508": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114509": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 80
+  },
+  "OD114510": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114511": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114512": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114513": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114514": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114515": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114516": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 82
+  },
+  "OD114517": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 82
+  },
+  "OD114518": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114519": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114520": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114521": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114522": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114523": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114524": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114525": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 90
+  },
+  "OD114526": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114527": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114528": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114529": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114530": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD114531": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114532": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114533": {
+   "outcome": "return",
+   "loss": 161520,
+   "known_day": 82
+  },
+  "OD114534": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114535": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114536": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114537": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114538": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114539": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 90
+  },
+  "OD114540": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114541": {
+   "outcome": "return",
+   "loss": 73020,
+   "known_day": 86
+  },
+  "OD114542": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114543": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114544": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114545": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114546": {
+   "outcome": "rto",
+   "loss": 20625,
+   "known_day": 83
+  },
+  "OD114547": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114548": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114549": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114550": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114551": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 91
+  },
+  "OD114552": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114553": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114554": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114555": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 90
+  },
+  "OD114556": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114557": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114558": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114559": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114560": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114561": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 83
+  },
+  "OD114562": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 91
+  },
+  "OD114563": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114564": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114565": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114566": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 84
+  },
+  "OD114567": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114568": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 82
+  },
+  "OD114569": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 85
+  },
+  "OD114570": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114571": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114572": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114573": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114574": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 85
+  },
+  "OD114575": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114576": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114577": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114578": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114579": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114580": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 85
+  },
+  "OD114581": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114582": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 82
+  },
+  "OD114583": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114584": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114585": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114586": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114587": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114588": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114589": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114590": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114591": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 82
+  },
+  "OD114592": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114593": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114594": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114595": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114596": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114597": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114598": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114599": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 79
+  },
+  "OD114600": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 91
+  },
+  "OD114601": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114602": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114603": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114604": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114605": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114606": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114607": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114608": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114609": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 83
+  },
+  "OD114610": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114611": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114612": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114613": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114614": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 87
+  },
+  "OD114615": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114616": {
+   "outcome": "return",
+   "loss": 25050,
+   "known_day": 92
+  },
+  "OD114617": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114618": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114619": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114620": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114621": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114622": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 81
+  },
+  "OD114623": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114624": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114625": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114626": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 79
+  },
+  "OD114627": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114628": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114629": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114630": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114631": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114632": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114633": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114634": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114635": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114636": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114637": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 92
+  },
+  "OD114638": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114639": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114640": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114641": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114642": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 88
+  },
+  "OD114643": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114644": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114645": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 84
+  },
+  "OD114646": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114647": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114648": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114649": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 83
+  },
+  "OD114650": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 86
+  },
+  "OD114651": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 85
+  },
+  "OD114652": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114653": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114654": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114655": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114656": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114657": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 84
+  },
+  "OD114658": {
+   "outcome": "rto",
+   "loss": 23125,
+   "known_day": 81
+  },
+  "OD114659": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114660": {
+   "outcome": "return",
+   "loss": 18150,
+   "known_day": 85
+  },
+  "OD114661": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114662": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 89
+  },
+  "OD114663": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114664": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 83
+  },
+  "OD114665": {
+   "outcome": "rto",
+   "loss": 16375,
+   "known_day": 80
+  },
+  "OD114666": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114667": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114668": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 87
+  },
+  "OD114669": {
+   "outcome": "rto",
+   "loss": 19750,
+   "known_day": 83
+  },
+  "OD114670": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 88
+  },
+  "OD114671": {
+   "outcome": "kept",
+   "loss": 0,
+   "known_day": 90
+  },
+  "OD114672": {
+   "outcome": "return",
+   "loss": 21600,
+   "known_day": 90
+  }
+ },
  "rings": [
   {
    "id": "R1",
@@ -24718,6 +36500,7 @@
   "C08985": "refuser"
  },
  "meta": {
+  "live_day": 75,
   "seed": 20261215,
   "per_day": 160,
   "drift": false,

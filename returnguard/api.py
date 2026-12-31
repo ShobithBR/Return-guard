@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from datetime import timedelta
 
-from .pipeline import Result
+from .pipeline import Result, monitor
 from .policy import ACTIONS, MARGIN
 from .records import START
 
@@ -34,14 +34,18 @@ def payload(res: Result, s: dict | None = None, source: dict | None = None) -> d
     flagged = sorted((r for r in q if r["action"] != "ship"), key=lambda r: -r["p"])
     fit = [r for r in res.rows if r["window"] == "fit"]
     val = [r for r in res.rows if r["window"] == "val"]
+    wait = [r for r in res.rows if r["window"] in ("settling", "in_flight")]
     out = {
         "source": source or {},
         "windows": {
             "fit": {"orders": len(fit), "from": date_of(min(r["day"] for r in fit)), "to": date_of(max(r["day"] for r in fit))},
             "val": {"orders": len(val), "from": date_of(min(r["day"] for r in val)), "to": date_of(max(r["day"] for r in val))} if val else None,
+            "wait": {"orders": len(wait), "from": date_of(min(r["day"] for r in wait)),
+                     "to": date_of(max(r["day"] for r in wait))} if wait else None,
             "queue": {"orders": len(q), "from": date_of(min(r["day"] for r in q)), "to": date_of(max(r["day"] for r in q))} if q else None,
         },
         "seconds": round(res.seconds, 2),
+        "as_of": date_of(res.as_of), "mature_by": res.mature_by, "monitor": monitor(res),
         "thresholds": {"confirm": min(res.t_confirm, 1.0), "strong": min(res.t_strong, 1.0)},
         "val": res.val,
         "actions": {k: {"label": a.label, "cost": a.cost, "stops_rto": a.stops_rto, "stops_return": a.stops_return,

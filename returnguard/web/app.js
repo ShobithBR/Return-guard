@@ -110,11 +110,17 @@
     ].map(([c, v, l, x]) => `<div class="kpi glass ${c}"><span>${esc(l)}</span><b>${esc(v)}</b>${x}</div>`).join('');
   }
   function drawTimeline() {
-    const W = D.windows, parts = [['fit', 'Learns', W.fit], ['val', 'Tunes thresholds', W.val], ['test', D.test ? 'Sealed test' : 'Queue to score', W.queue]].filter(x => x[2]);
+    const W = D.windows, parts = [['fit', 'Learns', W.fit], ['val', 'Tunes thresholds', W.val],
+      ['wait', 'Not settled yet', W.wait], ['test', D.test ? 'Sealed test' : 'New orders to decide', W.queue]].filter(x => x[2]);
     const total = parts.reduce((s, x) => s + x[2].orders, 0);
     $('#timeline').innerHTML = parts.map(([k, l, w]) => `<div class="${k}" style="flex:${Math.max(w.orders / total, .16)}"><b>${l} · ${N(w.orders)} orders</b><small>${w.from} to ${w.to}</small></div>`).join('');
+    const m = D.monitor, tone = m.psi_label === 'stable' ? 'ok' : 'warn';
+    $('#health').innerHTML = `<span><b>Go-live ${esc(D.as_of)}.</b> The model only learns from orders at least ${D.mature_by} days old, because
+      that is how long outcomes take to settle. Newer orders would make the recent past look worse than it was, since RTOs come back before returns.</span>
+      <span class="pill ${tone}">Score drift ${m.psi.toFixed(2)} · ${esc(m.psi_label)}</span>
+      <span class="pill">Flagged ${pct(m.queue_flag, 0)} now · ${pct(m.val_flag, 0)} in validation</span>
+      ${m.warnings.map(w => `<span class="pill warn">${esc(w)}</span>`).join('')}`;
   }
-
   // ---- trade-off
   const X0 = 64, X1 = 540, Y0 = 24, Y1 = 344;
   const sx = r => X0 + r * (X1 - X0), sy = p => Y1 - p * (Y1 - Y0);
