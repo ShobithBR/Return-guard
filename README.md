@@ -137,39 +137,282 @@ addresses alone.
 
 ## Architecture
 
-```
-orders.csv + outcomes.csv          answer_key.json (sealed)
-        │                                   │
-   features.py   point-in-time replay:      │
-                 customer, pincode and      │
-                 linked-account history     │
-        │                                   │
-   model.py      logistic regression,       │
-                 reason codes per order     │
-        │                                   │
-   rings.py      union-find over shared     │
-                 devices and addresses      │
-        │                                   │
-   policy.py     two thresholds tuned on    │
-                 validation, by net rupees  │
-        │                                   │
-   pipeline.py ── decisions for the queue ── score.py ── precision, recall, CIs, ₹, rules,
-                                                          fairness, calibration, rings
+GitHub doesn't run scripts in a README. So each block in the diagram is numbered, and **the panel with the same
+number below it opens when you click it**. Each panel says what the block is, how it works, and what it hands on.
+
+```mermaid
+flowchart TD
+    IN["① Inputs<br/>orders.csv · outcomes.csv"]:::data
+    KEY[("⑧ answer_key.json<br/>sealed test outcomes")]:::sealed
+    F["② features.py<br/>point-in-time replay"]:::step
+    M["③ model.py<br/>logistic regression + reasons"]:::step
+    R["④ rings.py<br/>abuse-ring sentinel"]:::step
+    P["⑤ policy.py<br/>steps, costs, thresholds"]:::step
+    PL["⑥ pipeline.py<br/>split by time, decide"]:::step
+    Q["⑦ Decision queue<br/>step + 3 reasons per order"]:::data
+    S["⑨ score.py<br/>held-out metrics in ₹"]:::judge
+    B["⑩ bench.py<br/>40 unseen merchants"]:::judge
+    W["⑪ server.py + web/<br/>examiner page"]:::ui
+
+    IN --> F --> M --> PL
+    IN --> R --> PL
+    P --> PL
+    PL --> Q --> S
+    KEY -. only score.py reads it .-> S
+    S --> B
+    S --> W
+    Q --> W
+
+    classDef data fill:#12302c,stroke:#3fd2bc,color:#e8f5f2
+    classDef step fill:#14232a,stroke:#8ab8ff,color:#e8f0ff
+    classDef judge fill:#2a1d18,stroke:#ff8f6b,color:#ffeae2
+    classDef sealed fill:#2a1d18,stroke:#ff8f6b,color:#ffeae2,stroke-dasharray:5 4
+    classDef ui fill:#1d1a2e,stroke:#b9a4ff,color:#efeaff
 ```
 
-- **Features (36).** Payment, tier, category, value, items, several sizes of one item, discount, a first-order
-  coupon, late night, social-media click, website, short address, no landmark, unverified phone, first order, account
-  age. History terms: the customer's and the pincode's past send-back rates (smoothed), linked accounts and their
-  rate, accounts on the device or address, and repeat orders from the phone. Plus COD crosses.
-- **Model.** Logistic regression written from scratch, with Adam and L2 regularisation, on standardised features
-  clipped to ±4. It trains in about a second on 10,000 orders. A reason code is a feature's push on the log-odds
-  against the average order, and it is shown only when the feature is true of this order.
-- **Policy.** Orders from flagged abuse groups go straight to the strong step. Every other order is confirmed when
-  its risk passes one threshold, and gets the strong step when it passes a second. Both thresholds are chosen on
-  the validation window to maximise net rupees.
-- **Rings.** These are groups of four or more accounts linked by device or address. A group is flagged when it is
-  tightly linked (three or more accounts on one device, or all created within ten days) and either has no history
-  yet or sends back half its orders.
+Teal blocks are data, blue blocks are the risk engine, coral blocks are the judge. The dashed line is the only
+place test outcomes enter, and only the scorer is on the other end of it.
+
+<details>
+<summary><b>① Inputs</b>: what the merchant already has</summary>
+
+<br>
+
+**What it is.** There are two CSV files. `orders.csv` has one row per order, with the facts known at checkout:
+when it was placed, payment method, category, value, items, sizes of the same item, discount, coupon, channel,
+pincode and its tier, address length, landmark, whether the phone passed OTP, and when the account was created.
+Phone, device and address are opaque hashed ids, used only to link accounts.
+
+`outcomes.csv` holds what the merchant has learned so far: `kept`, `rto` or `return`, the **day it learned it**,
+and the rupee loss.
+
+**How it works.** An order with no outcome row is a new order still to be scored, and it goes to the queue.
+`records.py` reads both files and rejects unknown values with a message that names the column and the value.
+Money is kept in paise as integers, so no rupee figure gets a rounding error.
+
+**Hands on.** Orders and known outcomes go to ② and ④.
+
+</details>
+
+<details>
+<summary><b>② features.py</b>: 36 facts per order, using only the past</summary>
+
+<br>
+
+**What it is.** This block turns each order into 36 numbers the model can weigh.
+
+| Group | Examples |
+|---|---|
+| The order itself | COD, tier-3 pincode, apparel, log of value, 3+ items, **several sizes of one item**, discount of 40%+, first-order coupon, placed midnight to 6 am, came from a social-media link |
+| The checkout details | short address, no landmark, phone not verified by OTP, first order, account created that day or the day before |
+| History | the customer's past send-back rate, the pincode's past send-back rate, how much pincode history there is |
+| Links | linked to 3+ accounts, the linked accounts' send-back rate, device shared with another account, address used by several accounts in 30 days, repeat orders from one phone in 24 hours |
+| Crosses | COD × tier 3, COD × first order, COD × unverified phone, apparel × several sizes |
+
+**How it works.** Orders are replayed in time order. Before each order is scored, the block applies **only the
+outcomes whose `known_day` is earlier than the order's day**. So a return that happens next week can't make
+today's order look risky. Rates are smoothed towards the merchant's overall rate, so a customer with one return
+in one order doesn't jump to 100%. A union-find structure joins accounts that share a device or address, and
+tracks each linked group's size and losses.
+
+**Hands on.** A feature row per order goes to ③, and readable facts per order go to the reason codes.
+
+**Tested by** `test_features_only_use_outcomes_known_before_the_order`, which rewrites every future outcome and
+checks that no past feature changes.
+
+</details>
+
+<details>
+<summary><b>③ model.py</b>: a risk score and the reasons behind it</summary>
+
+<br>
+
+**What it is.** This is logistic regression written from scratch in about 100 lines, with no libraries. It gives
+each order a probability that it will come back as RTO or a return.
+
+**How it works.** Numeric features are standardised on the training rows and clipped to ±4, so an extreme value
+can't swing the score. Training uses Adam for 6 passes with L2 regularisation, and takes about a second on
+10,000 orders.
+
+For each order, the **reason codes** are the features that pushed its score up the most against an average
+order. A reason is kept only when it is true of this order. A COD order with an unverified phone and two sizes
+of one kurta reads:
+
+> 2 sizes of the same item in the cart · COD with an unverified phone · COD on a first order
+
+The **region-blind** variant drops tier and pincode history, and the page compares the two.
+
+**Hands on.** A score and up to three reasons per order go to ⑥.
+
+</details>
+
+<details>
+<summary><b>④ rings.py</b>: groups of accounts acting together</summary>
+
+<br>
+
+**What it is.** The abuse-ring sentinel. It finds groups of accounts linked by a shared device or address, and
+flags the ones that look organised.
+
+**How it works.** A union-find joins accounts that share a device or address. A group is flagged when all
+three of these hold:
+
+1. it has **4 or more accounts**, which families and offices that share a device rarely reach;
+2. it is **tightly tied**: 3 or more accounts on one device, or all accounts created within 10 days;
+3. it is **too new to judge** (fewer than 3 known outcomes) or **already sends back half its orders**.
+
+Each flag carries its evidence in words, such as *"5 accounts on one device; 12 of 13 known orders sent back"*.
+Before the merchant decides anything about a group, a person looks at it. Nothing is blocked automatically.
+
+**Hands on.** Flagged groups go to ⑥. Their orders get the strong step whatever their score.
+
+**Measured:** across 40 unseen merchants it caught 407 of 460 planted rings, and 410 of the 411 groups it
+flagged were real rings.
+
+</details>
+
+<details>
+<summary><b>⑤ policy.py</b>: what to do, and what it costs</summary>
+
+<br>
+
+**What it is.** The menu of steps, what each one costs, and the search for the two thresholds.
+
+| Step | Cost | Stops RTO | Stops returns | Genuine customers who walk away |
+|---|---:|---:|---:|---:|
+| Ship as usual | — | — | — | — |
+| Confirm by call or WhatsApp | ₹6 | 30% | 5% | 3% |
+| Ask for prepayment (COD) | ₹3 | 80% | 10% | 15% |
+| Check by hand (prepaid) | ₹40 | 30% | 35% | 3% |
+
+**How it works.** Each order's value under a step is `rupees stopped − step cost` when it really comes back, and
+`− step cost − 35% margin × the chance the customer walks away` when it would have been kept. That second line is
+the **false-positive cost**, and it's charged on every false alarm.
+
+Orders are sorted by risk. Two thresholds are then searched over 201 score percentiles. Orders above the higher
+threshold get the strong step, and orders between the two get a confirmation call. Prefix sums make this search
+of about 40,000 pairs take milliseconds. The pair with the highest net rupees **on the validation window** wins.
+
+**Hands on.** Two thresholds and the step for any score go to ⑥.
+
+</details>
+
+<details>
+<summary><b>⑥ pipeline.py</b>: the time split and the decisions</summary>
+
+<br>
+
+**What it is.** The block that ties the others together.
+
+**How it works.**
+
+```
+labelled orders, oldest first  ──►  first 2/3: the model learns   (Oct 1 – Nov 19, 9,691 orders)
+                                    last 1/3: thresholds tuned    (Nov 20 – Dec 14, 4,981 orders)
+orders with no outcome yet     ──►  the queue: scored and decided (Dec 15 – Dec 29, 3,123 orders)
+```
+
+Nothing is shuffled, so the model is always judged on a later period than it learned from, the way it would be
+used in a real store. If fewer than 300 orders have a known outcome, or they're all of one kind, it stops with a
+message that says so instead of training a bad model.
+
+**Hands on.** For every queue order, a step and up to three reasons go to ⑦.
+
+**Tested by** `test_the_queue_does_not_influence_the_model_or_thresholds`, which deletes the queue and checks that
+the model and thresholds come out identical.
+
+</details>
+
+<details>
+<summary><b>⑦ Decision queue</b>: what the merchant acts on</summary>
+
+<br>
+
+**What it is.** The output a merchant uses: every new order with its risk, its step and its reasons, riskiest
+first. The CLI writes it to `out/decisions.csv`. The web page lists it and lets you download it.
+
+```
+order,risk,action,what_to_do,reason_1,reason_2,reason_3
+OD117155,0.978,prepay,Ask for UPI prepayment or a token advance,3 sizes of the same item in the cart,COD with an unverified phone,COD on a first order
+```
+
+On the demo merchant, 859 of 3,123 new orders get a step: 506 are asked to prepay, 187 get a confirmation call
+and 166 get a manual check. The other 2,264 ship as usual.
+
+</details>
+
+<details>
+<summary><b>⑧ answer_key.json</b>: the sealed truth</summary>
+
+<br>
+
+**What it is.** The real outcome of every queue order, plus the planted abuse rings. The generator writes it, and
+**only the scorer reads it**.
+
+**How it works.** The synthetic merchant (`generate.py`) has hidden customer types: honest customers, size
+bracketers, serial returners, COD refusers and rings. It also has a Diwali spike, and optionally a courier outage.
+Outcomes in the test fortnight are written only to this file, never to `outcomes.csv`. For your own data, you can
+upload a key in the same shape, or leave it out and get the queue without a score.
+
+**Tested by** `test_the_scorer_never_reads_the_key_or_the_generator`, which fails if any engine module mentions the
+key or the generator, and `test_test_window_outcomes_are_not_handed_to_the_model`.
+
+</details>
+
+<details>
+<summary><b>⑨ score.py</b>: the judge, in rupees</summary>
+
+<br>
+
+**What it is.** It compares the queue's decisions with the sealed key and reports everything a sceptical examiner
+would ask for.
+
+| Measure | On the demo merchant |
+|---|---|
+| Precision with a 95% bootstrap interval (300 resamples) | 60.1% (56.9–62.8%) |
+| Recall with a 95% bootstrap interval | 50.6% (47.7–53.3%) |
+| AUC, average precision, Brier score | 0.746, PR curve, 0.182 |
+| Losses prevented, **false-positive cost** (step cost + lost margin), still lost, net | ₹62,598 · **₹21,047** · ₹2,34,068 · ₹35,388 |
+| Five simple rules on the same orders and costs | best rule nets ₹12,807 |
+| Fairness by tier and by payment | flag rate, false-alarm rate, precision, recall |
+| Calibration in 10 bands | predicted against actual |
+| Rings caught against rings planted | 8 of 9, all flags real |
+
+**Hands on.** A report to ⑩ and ⑪.
+
+</details>
+
+<details>
+<summary><b>⑩ bench.py</b>: is it luck?</summary>
+
+<br>
+
+**What it is.** It repeats the whole run on 40 merchants that were never used during development: 20 steady
+(seeds 5001–5020) and 20 with drift (seeds 6001–6020: a tier-3 courier outage, more rings, new rings only in
+the test fortnight, and 25% more volume). Each merchant is scored with and without region features.
+
+**How it works.** Merchants run in parallel processes, and all 40 take about 100 seconds. It reports the mean,
+the worst and best merchant, and how often the model beats the best rule. It beat the best rule on 40 of 40.
+The result is saved to `out/benchmark.json`, which the page shows.
+
+</details>
+
+<details>
+<summary><b>⑪ server.py + web/</b>: the examiner page</summary>
+
+<br>
+
+**What it is.** A local web server, written with the Python standard library only, and a single page with no
+frameworks.
+
+**How it works.** The page asks the server to generate or read a merchant, then draws the answer. Python does
+the training, tuning and scoring. The page computes one thing itself: the live threshold slider. It replays the
+held-out orders with the same cost rule as `policy.py`, and it matches the backend to the rupee.
+
+The server answers only on `127.0.0.1`, refuses any other Host header, serves only files inside `web/`, and caps
+uploads at 12 MB. See the [web app setup guide](docs/web-app-setup.md).
+
+</details>
 
 ## Run it
 
