@@ -164,7 +164,7 @@ python -m returnguard run history/ --new todays_orders.csv
 
 ## Architecture
 
-![How returnguard works: inputs feed the features, the model and the ring sentinel; the pipeline decides; the scorer alone reads the sealed key](docs/images/architecture.jpg)
+![How returnguard works: inputs feed the features, the model and the ring sentinel; the pipeline decides; the scorer alone reads the sealed key](docs/images/architecture-diagram.jpg)
 
 **Tap or click a block's name below to open it.** Each panel says what the block is, how it works, and what it
 hands on. The numbers match the diagram.
