@@ -158,7 +158,7 @@ flowchart TD
     IN --> R --> PL
     P --> PL
     PL --> Q --> S
-    KEY -. only score.py reads it .-> S
+    KEY -.->|"only the scorer reads it"| S
     S --> B
     S --> W
     Q --> W
