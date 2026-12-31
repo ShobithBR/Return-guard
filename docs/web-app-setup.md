@@ -23,11 +23,11 @@ No Python yet? Install it from [python.org/downloads](https://www.python.org/dow
 With git:
 
 ```
-git clone https://github.com/ShobithBR/returnguard.git
-cd returnguard
+git clone https://github.com/ShobithBR/Return-guard.git
+cd Return-guard
 ```
 
-Without git: on the [repository page](https://github.com/ShobithBR/returnguard), choose **Code → Download ZIP**,
+Without git: on the [repository page](https://github.com/ShobithBR/Return-guard), choose **Code → Download ZIP**,
 unzip it, and open a terminal in the unzipped folder.
 
 ## 3. Start the app

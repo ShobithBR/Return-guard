@@ -16,8 +16,8 @@
 **Try it in 30 seconds.** There are no packages to install:
 
 ```
-git clone https://github.com/ShobithBR/returnguard.git
-cd returnguard
+git clone https://github.com/ShobithBR/Return-guard.git
+cd Return-guard
 python -m returnguard serve
 ```
 
